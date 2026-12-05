@@ -1,0 +1,27 @@
+{
+ "dataset": "manual_20",
+ "version": "1.0.0",
+ "seed": null,
+ "manual": true,
+ "as_of": "1404/09/30",
+ "doc_count": 20,
+ "clause_count": 32,
+ "edge_count": 18,
+ "query_count": 20,
+ "scenario_counts": {
+  "S1": 1,
+  "S2": 3,
+  "S3": 1,
+  "S4": 2,
+  "S5": 1,
+  "S6": 2,
+  "S7": 1,
+  "S8": 2,
+  "S9": 1,
+  "S10": 3,
+  "S11": 1,
+  "S12": 1,
+  "S13": 2,
+  "S14": 1
+ }
+}

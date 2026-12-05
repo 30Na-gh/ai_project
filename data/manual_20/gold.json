@@ -1,0 +1,555 @@
+{
+ "m_doc_01_c01": {
+  "state": "repealed",
+  "current_text": "سقف تسهیلات ۵۰۰ میلیون ریال برای متقاضیان واجد شرایط تعیین می‌شود.",
+  "reason_edges": [
+   {
+    "source": "m_doc_02_c01",
+    "target": "m_doc_01_c01",
+    "relation_type": "repeal",
+    "date": "1401/07/05",
+    "effective_date": "1401/07/05",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S14",
+  "version_chain": []
+ },
+ "m_doc_01_c02": {
+  "state": "valid",
+  "current_text": "نرخ سود تسهیلات ۱۸ درصد و بازپرداخت آن حداکثر ۳۶ ماه است.",
+  "reason_edges": [],
+  "scenario_tag": "S11",
+  "version_chain": []
+ },
+ "m_doc_01_c03": {
+  "state": "valid",
+  "current_text": "ارائه ۲ ضامن معتبر برای دریافت وام الزامی است.",
+  "reason_edges": [],
+  "scenario_tag": "S13",
+  "version_chain": []
+ },
+ "m_doc_02_c01": {
+  "state": "valid",
+  "current_text": "بند ۱ بخشنامه شماره ١٤٠٠/٣٠١ مورخ ١٤٠٠/٠٣/١٠ به‌طور كامل لغو مي‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "m_doc_02_c02": {
+  "state": "valid",
+  "current_text": "بند ۲ بخشنامه شماره ۱۴۰۰/۳۰۳ مورخ ۱۴۰۰/۰۵/۲۲ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "m_doc_03_c01": {
+  "state": "valid",
+  "current_text": "سقف تسهیلات ۵۰۰ میلیون ریال برای متقاضیان واجد شرایط تعیین می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": "S7",
+  "version_chain": []
+ },
+ "m_doc_03_c02": {
+  "state": "repealed",
+  "current_text": "نرخ سود تسهیلات ۱۸ درصد و بازپرداخت آن حداکثر ۳۶ ماه است.",
+  "reason_edges": [
+   {
+    "source": "m_doc_02_c02",
+    "target": "m_doc_03_c02",
+    "relation_type": "repeal",
+    "date": "1401/07/05",
+    "effective_date": "1401/07/05",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S1",
+  "version_chain": []
+ },
+ "m_doc_03_c03": {
+  "state": "valid",
+  "current_text": "ارائه ۲ ضامن معتبر برای دریافت وام الزامی است.",
+  "reason_edges": [],
+  "scenario_tag": "S13",
+  "version_chain": []
+ },
+ "m_doc_04_c01": {
+  "state": "repealed",
+  "current_text": "سقف مرخصی استحقاقی سالانه کارکنان ۳۰ روز کاری است.",
+  "reason_edges": [
+   {
+    "source": "m_doc_05_c01",
+    "target": "m_doc_04",
+    "relation_type": "repeal",
+    "date": "1402/02/15",
+    "effective_date": "1402/02/15",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S2",
+  "version_chain": []
+ },
+ "m_doc_04_c02": {
+  "state": "repealed",
+  "current_text": "مرخصی استعلاجی بیش از ۱۵ روز منوط به تأیید کمیسیون پزشکی است.",
+  "reason_edges": [
+   {
+    "source": "m_doc_05_c01",
+    "target": "m_doc_04",
+    "relation_type": "repeal",
+    "date": "1402/02/15",
+    "effective_date": "1402/02/15",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S2",
+  "version_chain": []
+ },
+ "m_doc_04_c03": {
+  "state": "repealed",
+  "current_text": "درخواست مرخصی باید ۳ روز پیش از شروع به تصویب مدیر برسد.",
+  "reason_edges": [
+   {
+    "source": "m_doc_05_c01",
+    "target": "m_doc_04",
+    "relation_type": "repeal",
+    "date": "1402/02/15",
+    "effective_date": "1402/02/15",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S2",
+  "version_chain": []
+ },
+ "m_doc_05_c01": {
+  "state": "valid",
+  "current_text": "بخشنامه شماره ۱۳۹۹/۳۰۴ مورخ ۱۳۹۹/۱۱/۰۲ و کلیه بندهای آن به‌طور کامل لغو می‌گردد. کلیه مقررات مغایر با این بخشنامه ملغی است.",
+  "reason_edges": [],
+  "scenario_tag": "S12",
+  "version_chain": []
+ },
+ "m_doc_06_c01": {
+  "state": "amended",
+  "current_text": "سقف گرنت پژوهشی سالانه اعضای هیئت علمی ۳۵۰ میلیون ریال است.",
+  "reason_edges": [
+   {
+    "source": "m_doc_07_c01",
+    "target": "m_doc_06_c01",
+    "relation_type": "amend",
+    "date": "1401/12/10",
+    "effective_date": "1401/12/10",
+    "scope": "partial",
+    "new_text": "سقف گرنت پژوهشی سالانه اعضای هیئت علمی ۳۵۰ میلیون ریال است.",
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S3",
+  "version_chain": [
+   {
+    "date": "1400/09/01",
+    "text": "سقف گرنت پژوهشی سالانه اعضای هیئت علمی ۲۰۰ میلیون ریال است.",
+    "source": "m_doc_06_c01"
+   },
+   {
+    "date": "1401/12/10",
+    "text": "سقف گرنت پژوهشی سالانه اعضای هیئت علمی ۳۵۰ میلیون ریال است.",
+    "source": "m_doc_07_c01"
+   }
+  ]
+ },
+ "m_doc_07_c01": {
+  "state": "valid",
+  "current_text": "بند ۱ بخشنامه شماره ۱۴۰۰/۳۰۶ مورخ ۱۴۰۰/۰۹/۰۱ به شرح زیر اصلاح می‌شود: «سقف گرنت پژوهشی سالانه اعضای هیئت علمی ۳۵۰ میلیون ریال است.»",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "m_doc_08_c01": {
+  "state": "repealed",
+  "current_text": "خریدهای بالای ۱۰۰۰ میلیون ریال باید از طریق مناقصه عمومی انجام شود.",
+  "reason_edges": [
+   {
+    "source": "m_doc_09_c01",
+    "target": "m_doc_08_c01",
+    "relation_type": "repeal",
+    "date": "1401/08/20",
+    "effective_date": "1401/08/20",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S4",
+  "version_chain": []
+ },
+ "m_doc_09_c01": {
+  "state": "repealed",
+  "current_text": "بند ۱ بخشنامه شماره ۱۴۰۰/۳۰۸ مورخ ۱۴۰۰/۰۴/۱۸ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [
+   {
+    "source": "m_doc_10_c01",
+    "target": "m_doc_09_c01",
+    "relation_type": "repeal",
+    "date": "1402/06/05",
+    "effective_date": "1402/06/05",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S4",
+  "version_chain": []
+ },
+ "m_doc_10_c01": {
+  "state": "valid",
+  "current_text": "بند ۱ بخشنامه شماره ۱۴۰۱/۳۰۹ مورخ ۱۴۰۱/۰۸/۲۰ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "m_doc_10_c02": {
+  "state": "valid",
+  "current_text": "بند ۱ بخشنامه شماره ۹۹۹۹/۹۹۹ مورخ ۱۴۰۰/۰۱/۰۱ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": "S9",
+  "version_chain": []
+ },
+ "m_doc_11_c01": {
+  "state": "amended",
+  "current_text": "سقف اضافه‌کاری ماهانه کارکنان ۸۰ ساعت است.",
+  "reason_edges": [
+   {
+    "source": "m_doc_12_c01",
+    "target": "m_doc_11_c01",
+    "relation_type": "amend",
+    "date": "1401/03/22",
+    "effective_date": "1401/03/22",
+    "scope": "partial",
+    "new_text": "سقف اضافه‌کاری ماهانه کارکنان ۷۰ ساعت است.",
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "m_doc_13_c01",
+    "target": "m_doc_11_c01",
+    "relation_type": "amend",
+    "date": "1402/11/08",
+    "effective_date": "1402/11/08",
+    "scope": "partial",
+    "new_text": "سقف اضافه‌کاری ماهانه کارکنان ۸۰ ساعت است.",
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S5",
+  "version_chain": [
+   {
+    "date": "1399/06/30",
+    "text": "سقف اضافه‌کاری ماهانه کارکنان ۶۰ ساعت است.",
+    "source": "m_doc_11_c01"
+   },
+   {
+    "date": "1401/03/22",
+    "text": "سقف اضافه‌کاری ماهانه کارکنان ۷۰ ساعت است.",
+    "source": "m_doc_12_c01"
+   },
+   {
+    "date": "1402/11/08",
+    "text": "سقف اضافه‌کاری ماهانه کارکنان ۸۰ ساعت است.",
+    "source": "m_doc_13_c01"
+   }
+  ]
+ },
+ "m_doc_12_c01": {
+  "state": "valid",
+  "current_text": "بند ۱ بخشنامه شماره ۱۳۹۹/۳۱۱ مورخ ۱۳۹۹/۰۶/۳۰ به شرح زیر اصلاح می‌شود: «سقف اضافه‌کاری ماهانه کارکنان ۷۰ ساعت است.»",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "m_doc_13_c01": {
+  "state": "valid",
+  "current_text": "بند ۱ بخشنامه شماره ۱۳۹۹/۳۱۱ مورخ ۱۳۹۹/۰۶/۳۰ به شرح زیر اصلاح می‌شود: «سقف اضافه‌کاری ماهانه کارکنان ۸۰ ساعت است.»",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "m_doc_13_c02": {
+  "state": "valid",
+  "current_text": "این بند به‌عنوان الحاقیه به بند ۱ بخشنامه شماره ۱۴۰۰/۳۰۳ مورخ ۱۴۰۰/۰۵/۲۲ اضافه می‌شود و اعتبار آن را تغییر نمی‌دهد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "m_doc_14_c01": {
+  "state": "repealed",
+  "current_text": "حداکثر واحد قابل اخذ در هر ترم ۲۰ واحد درسی است.",
+  "reason_edges": [
+   {
+    "source": "m_doc_15_c01",
+    "target": "m_doc_14_c01",
+    "relation_type": "repeal",
+    "date": "1402/04/12",
+    "effective_date": "1402/04/12",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S6",
+  "version_chain": []
+ },
+ "m_doc_14_c02": {
+  "state": "valid",
+  "current_text": "دانشجویان ممتاز با تأیید گروه آموزشی تا ۲۴ واحد مجاز به اخذ درس هستند.",
+  "reason_edges": [
+   {
+    "source": "m_doc_15_c01",
+    "target": "m_doc_14_c01",
+    "relation_type": "repeal",
+    "date": "1402/04/12",
+    "effective_date": "1402/04/12",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "m_doc_15_c02",
+    "target": "m_doc_14_c02",
+    "relation_type": "exception",
+    "date": "1402/04/12",
+    "effective_date": "1402/04/12",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S6",
+  "version_chain": []
+ },
+ "m_doc_15_c01": {
+  "state": "valid",
+  "current_text": "ماده ۱ بخشنامه شماره ۱۴۰۰/۳۱۴ مورخ ۱۴۰۰/۰۱/۱۵ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "m_doc_15_c02": {
+  "state": "valid",
+  "current_text": "تبصره ۱ بخشنامه شماره ۱۴۰۰/۳۱۴ مورخ ۱۴۰۰/۰۱/۱۵ از شمول لغو مستثنا است و همچنان معتبر باقی می‌ماند.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "m_doc_16_c01": {
+  "state": "unknown",
+  "current_text": "سقف پوشش بیمه درمان تکمیلی ۱۰۰ میلیون ریال در سال است. بند ۲ بخشنامه شماره ۱۴۰۱/۳۱۶ مورخ ۱۴۰۱/۰۵/۰۵ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [
+   {
+    "source": "m_doc_16_c01",
+    "target": "m_doc_16_c02",
+    "relation_type": "repeal",
+    "date": "1401/05/05",
+    "effective_date": "1401/05/05",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "m_doc_16_c02",
+    "target": "m_doc_16_c01",
+    "relation_type": "repeal",
+    "date": "1401/05/05",
+    "effective_date": "1401/05/05",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S8",
+  "version_chain": []
+ },
+ "m_doc_16_c02": {
+  "state": "unknown",
+  "current_text": "حق بیمه سهم کارمند ۷ درصد حقوق مبنا است. بند ۱ بخشنامه شماره ۱۴۰۱/۳۱۶ مورخ ۱۴۰۱/۰۵/۰۵ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [
+   {
+    "source": "m_doc_16_c01",
+    "target": "m_doc_16_c02",
+    "relation_type": "repeal",
+    "date": "1401/05/05",
+    "effective_date": "1401/05/05",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "m_doc_16_c02",
+    "target": "m_doc_16_c01",
+    "relation_type": "repeal",
+    "date": "1401/05/05",
+    "effective_date": "1401/05/05",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S8",
+  "version_chain": []
+ },
+ "m_doc_17_c01": {
+  "state": "unknown",
+  "current_text": "رمز عبور سامانه‌ها باید هر ۹۰ روز یک‌بار تغییر کند. بند ۱ بخشنامه شماره ۱۴۰۱/۳۱۸ مورخ ۱۴۰۱/۰۹/۰۹ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [
+   {
+    "source": "m_doc_17_c01",
+    "target": "m_doc_18_c01",
+    "relation_type": "repeal",
+    "date": "1400/08/08",
+    "effective_date": "1400/08/08",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "m_doc_18_c01",
+    "target": "m_doc_19_c01",
+    "relation_type": "repeal",
+    "date": "1401/09/09",
+    "effective_date": "1401/09/09",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "m_doc_19_c01",
+    "target": "m_doc_17_c01",
+    "relation_type": "repeal",
+    "date": "1402/10/10",
+    "effective_date": "1402/10/10",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S10",
+  "version_chain": []
+ },
+ "m_doc_18_c01": {
+  "state": "unknown",
+  "current_text": "حداقل طول رمز عبور ۸ نویسه است. بند ۱ بخشنامه شماره ۱۴۰۲/۳۱۹ مورخ ۱۴۰۲/۱۰/۱۰ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [
+   {
+    "source": "m_doc_17_c01",
+    "target": "m_doc_18_c01",
+    "relation_type": "repeal",
+    "date": "1400/08/08",
+    "effective_date": "1400/08/08",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "m_doc_18_c01",
+    "target": "m_doc_19_c01",
+    "relation_type": "repeal",
+    "date": "1401/09/09",
+    "effective_date": "1401/09/09",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "m_doc_19_c01",
+    "target": "m_doc_17_c01",
+    "relation_type": "repeal",
+    "date": "1402/10/10",
+    "effective_date": "1402/10/10",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S10",
+  "version_chain": []
+ },
+ "m_doc_19_c01": {
+  "state": "unknown",
+  "current_text": "دسترسی سطح ۳ تنها با تأیید مدیر فناوری اطلاعات مجاز است. بند ۱ بخشنامه شماره ۱۴۰۰/۳۱۷ مورخ ۱۴۰۰/۰۸/۰۸ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [
+   {
+    "source": "m_doc_17_c01",
+    "target": "m_doc_18_c01",
+    "relation_type": "repeal",
+    "date": "1400/08/08",
+    "effective_date": "1400/08/08",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "m_doc_18_c01",
+    "target": "m_doc_19_c01",
+    "relation_type": "repeal",
+    "date": "1401/09/09",
+    "effective_date": "1401/09/09",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "m_doc_19_c01",
+    "target": "m_doc_17_c01",
+    "relation_type": "repeal",
+    "date": "1402/10/10",
+    "effective_date": "1402/10/10",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S10",
+  "version_chain": []
+ },
+ "m_doc_20_c01": {
+  "state": "valid",
+  "current_text": "بند ۲ بخشنامه شماره ۱۴۰۰/۳۰۱ مورخ ۱۴۰۰/۰۳/۱۰ از تاریخ ۱۴۰۵/۰۱/۰۱ لغو می‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ }
+}

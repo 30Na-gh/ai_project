@@ -1,0 +1,200 @@
+[
+ {
+  "source": "m_doc_02_c01",
+  "target": "m_doc_01_c01",
+  "relation_type": "repeal",
+  "date": "1401/07/05",
+  "effective_date": "1401/07/05",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_02_c02",
+  "target": "m_doc_03_c02",
+  "relation_type": "repeal",
+  "date": "1401/07/05",
+  "effective_date": "1401/07/05",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_05_c01",
+  "target": "m_doc_04",
+  "relation_type": "repeal",
+  "date": "1402/02/15",
+  "effective_date": "1402/02/15",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_07_c01",
+  "target": "m_doc_06_c01",
+  "relation_type": "amend",
+  "date": "1401/12/10",
+  "effective_date": "1401/12/10",
+  "scope": "partial",
+  "new_text": "سقف گرنت پژوهشی سالانه اعضای هیئت علمی ۳۵۰ میلیون ریال است.",
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_09_c01",
+  "target": "m_doc_08_c01",
+  "relation_type": "repeal",
+  "date": "1401/08/20",
+  "effective_date": "1401/08/20",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_10_c01",
+  "target": "m_doc_09_c01",
+  "relation_type": "repeal",
+  "date": "1402/06/05",
+  "effective_date": "1402/06/05",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_12_c01",
+  "target": "m_doc_11_c01",
+  "relation_type": "amend",
+  "date": "1401/03/22",
+  "effective_date": "1401/03/22",
+  "scope": "partial",
+  "new_text": "سقف اضافه‌کاری ماهانه کارکنان ۷۰ ساعت است.",
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_13_c01",
+  "target": "m_doc_11_c01",
+  "relation_type": "amend",
+  "date": "1402/11/08",
+  "effective_date": "1402/11/08",
+  "scope": "partial",
+  "new_text": "سقف اضافه‌کاری ماهانه کارکنان ۸۰ ساعت است.",
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_15_c01",
+  "target": "m_doc_14_c01",
+  "relation_type": "repeal",
+  "date": "1402/04/12",
+  "effective_date": "1402/04/12",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_15_c02",
+  "target": "m_doc_14_c02",
+  "relation_type": "exception",
+  "date": "1402/04/12",
+  "effective_date": "1402/04/12",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_16_c01",
+  "target": "m_doc_16_c02",
+  "relation_type": "repeal",
+  "date": "1401/05/05",
+  "effective_date": "1401/05/05",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_16_c02",
+  "target": "m_doc_16_c01",
+  "relation_type": "repeal",
+  "date": "1401/05/05",
+  "effective_date": "1401/05/05",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_17_c01",
+  "target": "m_doc_18_c01",
+  "relation_type": "repeal",
+  "date": "1400/08/08",
+  "effective_date": "1400/08/08",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_18_c01",
+  "target": "m_doc_19_c01",
+  "relation_type": "repeal",
+  "date": "1401/09/09",
+  "effective_date": "1401/09/09",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_19_c01",
+  "target": "m_doc_17_c01",
+  "relation_type": "repeal",
+  "date": "1402/10/10",
+  "effective_date": "1402/10/10",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_20_c01",
+  "target": "m_doc_01_c02",
+  "relation_type": "repeal",
+  "date": "1403/02/20",
+  "effective_date": "1405/01/01",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_10_c02",
+  "target": "doc_missing_manual",
+  "relation_type": "repeal",
+  "date": "1402/06/05",
+  "effective_date": "1402/06/05",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "m_doc_13_c02",
+  "target": "m_doc_03_c01",
+  "relation_type": "supplement",
+  "date": "1402/11/08",
+  "effective_date": "1402/11/08",
+  "scope": "partial",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ }
+]

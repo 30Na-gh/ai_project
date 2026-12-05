@@ -1,0 +1,548 @@
+[
+ {
+  "query_id": "q_001",
+  "text": "مقررات تسهیلات بانکی موضوع بخشنامه شماره ۱۴۰۲/۱۳۰۰",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_01200_c01"
+  ],
+  "scenario_tag": "S13"
+ },
+ {
+  "query_id": "q_002",
+  "text": "مقررات مقررات انضباطی موضوع بخشنامه شماره ۱۴۰۰/۹۹۰",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00890_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_003",
+  "text": "بخشنامه شماره ۱۴۰۱/۱۳۰۹ درباره نقل و انتقال دانشجویی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_01209_c01"
+  ],
+  "scenario_tag": "S13"
+ },
+ {
+  "query_id": "q_004",
+  "text": "مقررات مرخصی کارکنان موضوع بخشنامه شماره ۱۴۰۲/۸۴۳",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00743_c01"
+  ],
+  "scenario_tag": "S9"
+ },
+ {
+  "query_id": "q_005",
+  "text": "بخشنامه شماره ۱۳۹۹/۴۱۹ درباره تسهیلات بانکی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00319_c01"
+  ],
+  "scenario_tag": "S4"
+ },
+ {
+  "query_id": "q_006",
+  "text": "وضعیت اعتبار بند ۴ بخشنامه ۱۳۹۹/۲۵۹",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00159_c04"
+  ],
+  "scenario_tag": "S2"
+ },
+ {
+  "query_id": "q_007",
+  "text": "بخشنامه شماره ۱۴۰۱/۹۲۵ درباره ارتقای اعضای هیئت علمی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00825_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_008",
+  "text": "وضعیت اعتبار ماده ۱ بخشنامه ۱۴۰۰/۴۴۴",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00344_c01"
+  ],
+  "scenario_tag": "S4"
+ },
+ {
+  "query_id": "q_009",
+  "text": "مقررات تدارکات و خرید موضوع بخشنامه شماره ۱۳۹۸/۱۱۹۹",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_01099_c01"
+  ],
+  "scenario_tag": "S13"
+ },
+ {
+  "query_id": "q_010",
+  "text": "مقررات مقررات انضباطی موضوع بخشنامه شماره ۱۴۰۱/۲۸۳",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00183_c01"
+  ],
+  "scenario_tag": "S3"
+ },
+ {
+  "query_id": "q_011",
+  "text": "مقررات ارتقای اعضای هیئت علمی موضوع بخشنامه شماره ۱۴۰۱/۹۰۶",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00806_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_012",
+  "text": "بخشنامه شماره ۱۴۰۰/۱۱۳۵ درباره تسهیلات بانکی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_01035_c01"
+  ],
+  "scenario_tag": "S12"
+ },
+ {
+  "query_id": "q_013",
+  "text": "مقررات مقررات آموزشی موضوع بخشنامه شماره ۱۳۹۹/۳۵۹",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00259_c01"
+  ],
+  "scenario_tag": "S4"
+ },
+ {
+  "query_id": "q_014",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۴۰۱/۱۲۷۹",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_01179_c01"
+  ],
+  "scenario_tag": "S13"
+ },
+ {
+  "query_id": "q_015",
+  "text": "بخشنامه شماره ۱۴۰۰/۱۱۸۶ درباره مرخصی کارکنان",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_01086_c01"
+  ],
+  "scenario_tag": "S12"
+ },
+ {
+  "query_id": "q_016",
+  "text": "مقررات ارتقای اعضای هیئت علمی موضوع بخشنامه شماره ۱۳۹۹/۲۸۹",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00189_c01"
+  ],
+  "scenario_tag": "S3"
+ },
+ {
+  "query_id": "q_017",
+  "text": "بخشنامه شماره ۱۴۰۰/۴۵۲ درباره گرنت پژوهشی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00352_c01"
+  ],
+  "scenario_tag": "S4"
+ },
+ {
+  "query_id": "q_018",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۴۰۱/۷۷۹",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00679_c01"
+  ],
+  "scenario_tag": "S8"
+ },
+ {
+  "query_id": "q_019",
+  "text": "بخشنامه شماره ۱۴۰۱/۸۰۶ درباره امنیت فناوری اطلاعات",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00706_c01"
+  ],
+  "scenario_tag": "S8"
+ },
+ {
+  "query_id": "q_020",
+  "text": "مقررات نقل و انتقال دانشجویی موضوع بخشنامه شماره ۱۳۹۸/۹۵۵",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00855_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_021",
+  "text": "وضعیت اعتبار ماده ۱ بخشنامه ۱۴۰۰/۱۲۷۳",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_01173_c01"
+  ],
+  "scenario_tag": "S13"
+ },
+ {
+  "query_id": "q_022",
+  "text": "مقررات امنیت فناوری اطلاعات موضوع بخشنامه شماره ۱۳۹۹/۶۵۳",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00553_c01",
+   "doc_00553_c02"
+  ],
+  "scenario_tag": "S6"
+ },
+ {
+  "query_id": "q_023",
+  "text": "بخشنامه شماره ۱۴۰۲/۱۰۵۱ درباره مالیات",
+  "as_of": "1405/06/01",
+  "relevant_clause_ids": [
+   "doc_00951_c01"
+  ],
+  "scenario_tag": "S11"
+ },
+ {
+  "query_id": "q_024",
+  "text": "بخشنامه شماره ۱۴۰۱/۱۱۱ درباره مقررات انضباطی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00011_c01"
+  ],
+  "scenario_tag": "S1"
+ },
+ {
+  "query_id": "q_025",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۴۰۲/۸۰۴",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00704_c01"
+  ],
+  "scenario_tag": "S8"
+ },
+ {
+  "query_id": "q_026",
+  "text": "مقررات مقررات آموزشی موضوع بخشنامه شماره ۱۴۰۰/۱۳۵",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00035_c01"
+  ],
+  "scenario_tag": "S1"
+ },
+ {
+  "query_id": "q_027",
+  "text": "مقررات مالیات موضوع بخشنامه شماره ۱۴۰۲/۱۳۹۶",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_01296_c01"
+  ],
+  "scenario_tag": "S14"
+ },
+ {
+  "query_id": "q_028",
+  "text": "بخشنامه شماره ۱۴۰۱/۸۵۷ درباره نقل و انتقال دانشجویی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00757_c01"
+  ],
+  "scenario_tag": "S9"
+ },
+ {
+  "query_id": "q_029",
+  "text": "بخشنامه شماره ۱۴۰۰/۲۳۵ درباره مالیات",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00135_c01",
+   "doc_00135_c02",
+   "doc_00135_c03",
+   "doc_00135_c04"
+  ],
+  "scenario_tag": "S2"
+ },
+ {
+  "query_id": "q_030",
+  "text": "مقررات تدارکات و خرید موضوع بخشنامه شماره ۱۴۰۰/۷۸۲",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00682_c01"
+  ],
+  "scenario_tag": "S8"
+ },
+ {
+  "query_id": "q_031",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۴۰۱/۹۸۹",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00889_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_032",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۴۰۰/۳۴۵",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00245_c01"
+  ],
+  "scenario_tag": "S4"
+ },
+ {
+  "query_id": "q_033",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۳۹۹/۱۱۵",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00015_c01"
+  ],
+  "scenario_tag": "S1"
+ },
+ {
+  "query_id": "q_034",
+  "text": "بخشنامه شماره ۱۳۹۸/۷۸۵ درباره نقل و انتقال دانشجویی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00685_c01"
+  ],
+  "scenario_tag": "S8"
+ },
+ {
+  "query_id": "q_035",
+  "text": "بخشنامه شماره ۱۳۹۹/۹۸۱ درباره رفاه و بیمه",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00881_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_036",
+  "text": "بخشنامه شماره ۱۴۰۱/۸۶۳ درباره نقل و انتقال دانشجویی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00763_c01"
+  ],
+  "scenario_tag": "S9"
+ },
+ {
+  "query_id": "q_037",
+  "text": "مقررات مالیات موضوع بخشنامه شماره ۱۴۰۰/۴۰۱",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00301_c01"
+  ],
+  "scenario_tag": "S4"
+ },
+ {
+  "query_id": "q_038",
+  "text": "بخشنامه شماره ۱۳۹۸/۸۴۴ درباره مالیات",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00744_c01"
+  ],
+  "scenario_tag": "S9"
+ },
+ {
+  "query_id": "q_039",
+  "text": "مقررات مرخصی کارکنان موضوع بخشنامه شماره ۱۴۰۲/۹۲۳",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00823_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_040",
+  "text": "مقررات مرخصی کارکنان موضوع بخشنامه شماره ۱۴۰۰/۱۳۷۰",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_01270_c01"
+  ],
+  "scenario_tag": "S14"
+ },
+ {
+  "query_id": "q_041",
+  "text": "بخشنامه شماره ۱۴۰۱/۶۲۳ درباره مرخصی کارکنان",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00523_c01",
+   "doc_00523_c02"
+  ],
+  "scenario_tag": "S6"
+ },
+ {
+  "query_id": "q_042",
+  "text": "وضعیت اعتبار ماده ۱ بخشنامه ۱۳۹۹/۸۸۳",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00783_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_043",
+  "text": "بخشنامه شماره ۱۴۰۰/۱۱۷۷ درباره مالیات",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_01077_c01"
+  ],
+  "scenario_tag": "S12"
+ },
+ {
+  "query_id": "q_044",
+  "text": "مقررات امنیت فناوری اطلاعات موضوع بخشنامه شماره ۱۳۹۸/۵۴۵",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00445_c01"
+  ],
+  "scenario_tag": "S5"
+ },
+ {
+  "query_id": "q_045",
+  "text": "مقررات امنیت فناوری اطلاعات موضوع بخشنامه شماره ۱۴۰۱/۹۳۹",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00839_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_046",
+  "text": "بخشنامه شماره ۱۴۰۱/۹۲۶ درباره ارتقای اعضای هیئت علمی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00826_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_047",
+  "text": "مقررات مقررات انضباطی موضوع بخشنامه شماره ۱۳۹۹/۶۴۵",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00545_c01",
+   "doc_00545_c02"
+  ],
+  "scenario_tag": "S6"
+ },
+ {
+  "query_id": "q_048",
+  "text": "بخشنامه شماره ۱۴۰۲/۱۴۷ درباره گرنت پژوهشی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00047_c01"
+  ],
+  "scenario_tag": "S1"
+ },
+ {
+  "query_id": "q_049",
+  "text": "بخشنامه شماره ۱۳۹۸/۱۲۰۰ درباره حقوق و دستمزد",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_01100_c01"
+  ],
+  "scenario_tag": "S13"
+ },
+ {
+  "query_id": "q_050",
+  "text": "وضعیت اعتبار ماده ۱ بخشنامه ۱۳۹۹/۳۰۹",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00209_c01"
+  ],
+  "scenario_tag": "S3"
+ },
+ {
+  "query_id": "q_051",
+  "text": "وضعیت اعتبار ماده ۱ بخشنامه ۱۳۹۹/۴۹۳",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00393_c01"
+  ],
+  "scenario_tag": "S5"
+ },
+ {
+  "query_id": "q_052",
+  "text": "بخشنامه شماره ۱۴۰۳/۹۶۵ درباره مقررات آموزشی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00865_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_053",
+  "text": "بخشنامه شماره ۱۴۰۱/۷۷۶ درباره گرنت پژوهشی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00676_c01"
+  ],
+  "scenario_tag": "S8"
+ },
+ {
+  "query_id": "q_054",
+  "text": "مقررات نقل و انتقال دانشجویی موضوع بخشنامه شماره ۱۳۹۹/۱۳۱۷",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_01217_c01"
+  ],
+  "scenario_tag": "S13"
+ },
+ {
+  "query_id": "q_055",
+  "text": "بخشنامه شماره ۱۴۰۰/۱۲۹۰ درباره مقررات انضباطی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_01190_c01"
+  ],
+  "scenario_tag": "S13"
+ },
+ {
+  "query_id": "q_056",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۴۰۰/۱۳۷۴",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_01274_c01"
+  ],
+  "scenario_tag": "S14"
+ },
+ {
+  "query_id": "q_057",
+  "text": "بخشنامه شماره ۱۴۰۲/۱۲۵۲ درباره گرنت پژوهشی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_01152_c01"
+  ],
+  "scenario_tag": "S13"
+ },
+ {
+  "query_id": "q_058",
+  "text": "مقررات گرنت پژوهشی موضوع بخشنامه شماره ۱۴۰۲/۳۵۴",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00254_c01"
+  ],
+  "scenario_tag": "S4"
+ },
+ {
+  "query_id": "q_059",
+  "text": "مقررات مقررات آموزشی موضوع بخشنامه شماره ۱۴۰۰/۱۳۰۳",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_01203_c01"
+  ],
+  "scenario_tag": "S13"
+ },
+ {
+  "query_id": "q_060",
+  "text": "بخشنامه شماره ۱۳۹۸/۱۰۹۶ درباره مقررات انضباطی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00996_c01"
+  ],
+  "scenario_tag": "S12"
+ }
+]

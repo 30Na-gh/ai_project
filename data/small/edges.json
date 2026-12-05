@@ -1,0 +1,200 @@
+[
+ {
+  "source": "doc_00002_c01",
+  "target": "doc_00001_c01",
+  "relation_type": "repeal",
+  "date": "1399/07/17",
+  "effective_date": "1399/07/17",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00004_c01",
+  "target": "doc_00003",
+  "relation_type": "repeal",
+  "date": "1401/08/01",
+  "effective_date": "1401/08/01",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00006_c01",
+  "target": "doc_00005_c01",
+  "relation_type": "amend",
+  "date": "1401/03/11",
+  "effective_date": "1401/03/11",
+  "scope": "partial",
+  "new_text": "رمز عبور سامانه‌ها باید هر 34 روز یک‌بار تغییر کند.",
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00008_c01",
+  "target": "doc_00007_c01",
+  "relation_type": "repeal",
+  "date": "1401/10/07",
+  "effective_date": "1401/10/07",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00009_c01",
+  "target": "doc_00008_c01",
+  "relation_type": "repeal",
+  "date": "1402/02/10",
+  "effective_date": "1402/02/10",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00011_c01",
+  "target": "doc_00010_c01",
+  "relation_type": "amend",
+  "date": "1399/01/22",
+  "effective_date": "1399/01/22",
+  "scope": "partial",
+  "new_text": "حق مسکن ماهانه 7723 هزار ریال تعیین می‌گردد.",
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00012_c01",
+  "target": "doc_00010_c01",
+  "relation_type": "amend",
+  "date": "1399/05/29",
+  "effective_date": "1399/05/29",
+  "scope": "partial",
+  "new_text": "افزایش سالانه حقوق 18 درصد اعمال می‌شود.",
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00013_c01",
+  "target": "doc_00010_c01",
+  "relation_type": "repeal",
+  "date": "1399/09/18",
+  "effective_date": "1399/09/18",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00015_c01",
+  "target": "doc_00014_c01",
+  "relation_type": "repeal",
+  "date": "1399/07/12",
+  "effective_date": "1399/07/12",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00017_c01",
+  "target": "doc_00016_c01",
+  "relation_type": "supplement",
+  "date": "1402/03/20",
+  "effective_date": "1402/03/20",
+  "scope": "partial",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00018_c01",
+  "target": "doc_00019_c01",
+  "relation_type": "repeal",
+  "date": "1400/11/10",
+  "effective_date": "1400/11/10",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00019_c01",
+  "target": "doc_00018_c01",
+  "relation_type": "repeal",
+  "date": "1400/11/10",
+  "effective_date": "1400/11/10",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00020_c01",
+  "target": "doc_missing_00020",
+  "relation_type": "repeal",
+  "date": "1402/09/26",
+  "effective_date": "1402/09/26",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00021_c01",
+  "target": "doc_00022_c01",
+  "relation_type": "repeal",
+  "date": "1401/07/16",
+  "effective_date": "1401/07/16",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00022_c01",
+  "target": "doc_00023_c01",
+  "relation_type": "repeal",
+  "date": "1401/11/14",
+  "effective_date": "1401/11/14",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00023_c01",
+  "target": "doc_00021_c01",
+  "relation_type": "repeal",
+  "date": "1402/04/01",
+  "effective_date": "1402/04/01",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00025_c01",
+  "target": "doc_00024_c01",
+  "relation_type": "repeal",
+  "date": "1400/02/01",
+  "effective_date": "1405/05/14",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ },
+ {
+  "source": "doc_00033_c01",
+  "target": "doc_00032_c01",
+  "relation_type": "repeal",
+  "date": "1398/07/09",
+  "effective_date": "1398/07/09",
+  "scope": "full",
+  "new_text": null,
+  "confidence": 1.0,
+  "low_confidence_flag": false
+ }
+]

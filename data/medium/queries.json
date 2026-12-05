@@ -1,0 +1,453 @@
+[
+ {
+  "query_id": "q_001",
+  "text": "مقررات نقل و انتقال دانشجویی موضوع بخشنامه شماره ۱۴۰۲/۲۴۷",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00147_c01"
+  ],
+  "scenario_tag": "S9"
+ },
+ {
+  "query_id": "q_002",
+  "text": "بخشنامه شماره ۱۴۰۰/۲۱۵ درباره مقررات انضباطی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00115_c01"
+  ],
+  "scenario_tag": "S7"
+ },
+ {
+  "query_id": "q_003",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۴۰۱/۳۳۷",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00237_c01"
+  ],
+  "scenario_tag": "S13"
+ },
+ {
+  "query_id": "q_004",
+  "text": "بخشنامه شماره ۱۳۹۸/۱۱۳ درباره حقوق و دستمزد",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00013_c01"
+  ],
+  "scenario_tag": "S1"
+ },
+ {
+  "query_id": "q_005",
+  "text": "بخشنامه شماره ۱۴۰۲/۲۷۷ درباره مقررات آموزشی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00177_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_006",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۳۹۹/۳۰۶",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00206_c01"
+  ],
+  "scenario_tag": "S12"
+ },
+ {
+  "query_id": "q_007",
+  "text": "وضعیت اعتبار ماده ۱ بخشنامه ۱۴۰۲/۲۶۷",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00167_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_008",
+  "text": "مقررات امنیت فناوری اطلاعات موضوع بخشنامه شماره ۱۳۹۹/۲۶۵",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00165_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_009",
+  "text": "مقررات مرخصی کارکنان موضوع بخشنامه شماره ۱۴۰۰/۳۳۳",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00233_c01"
+  ],
+  "scenario_tag": "S13"
+ },
+ {
+  "query_id": "q_010",
+  "text": "مقررات حقوق و دستمزد موضوع بخشنامه شماره ۱۳۹۸/۱۵۰",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00050_c01"
+  ],
+  "scenario_tag": "S4"
+ },
+ {
+  "query_id": "q_011",
+  "text": "بخشنامه شماره ۱۴۰۲/۱۸۳ درباره ارتقای اعضای هیئت علمی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00083_c01"
+  ],
+  "scenario_tag": "S5"
+ },
+ {
+  "query_id": "q_012",
+  "text": "مقررات تدارکات و خرید موضوع بخشنامه شماره ۱۳۹۸/۲۷۹",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00179_c01"
+  ],
+  "scenario_tag": "S11"
+ },
+ {
+  "query_id": "q_013",
+  "text": "مقررات حقوق و دستمزد موضوع بخشنامه شماره ۱۳۹۹/۲۷۱",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00171_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_014",
+  "text": "مقررات مقررات انضباطی موضوع بخشنامه شماره ۱۳۹۸/۱۷۳",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00073_c01"
+  ],
+  "scenario_tag": "S5"
+ },
+ {
+  "query_id": "q_015",
+  "text": "مقررات مقررات انضباطی موضوع بخشنامه شماره ۱۴۰۱/۳۳۹",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00239_c01"
+  ],
+  "scenario_tag": "S13"
+ },
+ {
+  "query_id": "q_016",
+  "text": "بخشنامه شماره ۱۳۹۸/۲۳۹ درباره رفاه و بیمه",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00139_c01"
+  ],
+  "scenario_tag": "S8"
+ },
+ {
+  "query_id": "q_017",
+  "text": "مقررات مقررات انضباطی موضوع بخشنامه شماره ۱۴۰۰/۱۹۶",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00096_c01"
+  ],
+  "scenario_tag": "S5"
+ },
+ {
+  "query_id": "q_018",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۴۰۰/۱۷۷",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00077_c01"
+  ],
+  "scenario_tag": "S5"
+ },
+ {
+  "query_id": "q_019",
+  "text": "مقررات حقوق و دستمزد موضوع بخشنامه شماره ۱۴۰۲/۱۹۳",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00093_c01"
+  ],
+  "scenario_tag": "S5"
+ },
+ {
+  "query_id": "q_020",
+  "text": "بخشنامه شماره ۱۴۰۲/۱۶۵ درباره تسهیلات بانکی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00065_c01"
+  ],
+  "scenario_tag": "S4"
+ },
+ {
+  "query_id": "q_021",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۴۰۲/۱۶۸",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00068_c01"
+  ],
+  "scenario_tag": "S4"
+ },
+ {
+  "query_id": "q_022",
+  "text": "مقررات مرخصی کارکنان موضوع بخشنامه شماره ۱۳۹۹/۲۵۵",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00155_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_023",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۳۹۹/۱۴۷",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00047_c01"
+  ],
+  "scenario_tag": "S3"
+ },
+ {
+  "query_id": "q_024",
+  "text": "بخشنامه شماره ۱۳۹۸/۳۴۰ درباره گرنت پژوهشی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00240_c01"
+  ],
+  "scenario_tag": "S13"
+ },
+ {
+  "query_id": "q_025",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۴۰۲/۲۴۸",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00148_c01"
+  ],
+  "scenario_tag": "S9"
+ },
+ {
+  "query_id": "q_026",
+  "text": "بخشنامه شماره ۱۴۰۰/۲۴۳ درباره امنیت فناوری اطلاعات",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00143_c01"
+  ],
+  "scenario_tag": "S8"
+ },
+ {
+  "query_id": "q_027",
+  "text": "مقررات مرخصی کارکنان موضوع بخشنامه شماره ۱۳۹۹/۲۵۷",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00157_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_028",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۴۰۲/۱۶۴",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00064_c01"
+  ],
+  "scenario_tag": "S4"
+ },
+ {
+  "query_id": "q_029",
+  "text": "مقررات رفاه و بیمه موضوع بخشنامه شماره ۱۳۹۸/۲۹۳",
+  "as_of": "1405/06/01",
+  "relevant_clause_ids": [
+   "doc_00193_c01"
+  ],
+  "scenario_tag": "S11"
+ },
+ {
+  "query_id": "q_030",
+  "text": "مقررات تدارکات و خرید موضوع بخشنامه شماره ۱۳۹۸/۳۱۵",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00215_c01"
+  ],
+  "scenario_tag": "S12"
+ },
+ {
+  "query_id": "q_031",
+  "text": "وضعیت اعتبار ماده ۱ بخشنامه ۱۳۹۹/۳۰۰",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00200_c01"
+  ],
+  "scenario_tag": "S12"
+ },
+ {
+  "query_id": "q_032",
+  "text": "مقررات مقررات آموزشی موضوع بخشنامه شماره ۱۴۰۰/۲۴۶",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00146_c01"
+  ],
+  "scenario_tag": "S8"
+ },
+ {
+  "query_id": "q_033",
+  "text": "مقررات ارتقای اعضای هیئت علمی موضوع بخشنامه شماره ۱۴۰۱/۱۰۵",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00005_c01"
+  ],
+  "scenario_tag": "S1"
+ },
+ {
+  "query_id": "q_034",
+  "text": "مقررات ارتقای اعضای هیئت علمی موضوع بخشنامه شماره ۱۴۰۲/۱۳۵",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00035_c01"
+  ],
+  "scenario_tag": "S3"
+ },
+ {
+  "query_id": "q_035",
+  "text": "بخشنامه شماره ۱۴۰۲/۱۸۰ درباره حقوق و دستمزد",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00080_c01"
+  ],
+  "scenario_tag": "S5"
+ },
+ {
+  "query_id": "q_036",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۳۹۹/۱۱۵",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00015_c01"
+  ],
+  "scenario_tag": "S1"
+ },
+ {
+  "query_id": "q_037",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۳۹۹/۲۶۴",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00164_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_038",
+  "text": "مقررات حقوق و دستمزد موضوع بخشنامه شماره ۱۴۰۰/۱۶۱",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00061_c01"
+  ],
+  "scenario_tag": "S4"
+ },
+ {
+  "query_id": "q_039",
+  "text": "وضعیت اعتبار ماده ۱ بخشنامه ۱۴۰۲/۲۶۹",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00169_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_040",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۳۹۹/۲۳۳",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00133_c01"
+  ],
+  "scenario_tag": "S8"
+ },
+ {
+  "query_id": "q_041",
+  "text": "مقررات امنیت فناوری اطلاعات موضوع بخشنامه شماره ۱۴۰۰/۲۷۴",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00174_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_042",
+  "text": "بخشنامه شماره ۱۳۹۹/۱۴۱ درباره ارتقای اعضای هیئت علمی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00041_c01"
+  ],
+  "scenario_tag": "S3"
+ },
+ {
+  "query_id": "q_043",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۴۰۱/۲۷۶",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00176_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_044",
+  "text": "بخشنامه شماره ۱۴۰۰/۱۹۹ درباره رفاه و بیمه",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00099_c01",
+   "doc_00099_c02"
+  ],
+  "scenario_tag": "S6"
+ },
+ {
+  "query_id": "q_045",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۳۹۸/۳۵۴",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00254_c01"
+  ],
+  "scenario_tag": "S14"
+ },
+ {
+  "query_id": "q_046",
+  "text": "مقررات رفاه و بیمه موضوع بخشنامه شماره ۱۴۰۰/۲۵۴",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00154_c01"
+  ],
+  "scenario_tag": "S9"
+ },
+ {
+  "query_id": "q_047",
+  "text": "بخشنامه شماره ۱۴۰۱/۲۳۶ درباره مرخصی کارکنان",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00136_c01"
+  ],
+  "scenario_tag": "S8"
+ },
+ {
+  "query_id": "q_048",
+  "text": "مقررات رفاه و بیمه موضوع بخشنامه شماره ۱۴۰۲/۳۵۶",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00256_c01"
+  ],
+  "scenario_tag": "S14"
+ },
+ {
+  "query_id": "q_049",
+  "text": "بخشنامه شماره ۱۴۰۰/۲۷۳ درباره امنیت فناوری اطلاعات",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00173_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "q_050",
+  "text": "وضعیت اعتبار بند ۱ بخشنامه ۱۳۹۸/۳۴۱",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "doc_00241_c01"
+  ],
+  "scenario_tag": "S13"
+ }
+]

@@ -1,0 +1,129 @@
+"""Centralized configuration: paths, fixed SEED, parameters, logging.
+
+All modules MUST import paths and parameters from here (single source of truth).
+Target runtime: Python 3.11+ (code is 3.11-compatible).
+"""
+from __future__ import annotations
+
+import logging
+import sys
+from pathlib import Path
+
+# ---------------------------------------------------------------------------
+# Paths
+# ---------------------------------------------------------------------------
+ROOT_DIR = Path(__file__).resolve().parent
+
+DATA_DIR = ROOT_DIR / "data"
+DATA_SMALL_DIR = DATA_DIR / "small"
+DATA_MEDIUM_DIR = DATA_DIR / "medium"
+DATA_LARGE_DIR = DATA_DIR / "large"
+DATA_MANUAL_DIR = DATA_DIR / "manual_20"
+
+CACHE_DIR = ROOT_DIR / "cache"
+CACHE_EXTRACT_DIR = CACHE_DIR / "extract"
+CACHE_EMBEDDINGS_DIR = CACHE_DIR / "embeddings"
+
+EVAL_DIR = ROOT_DIR / "eval"
+EVAL_RESULTS_DIR = EVAL_DIR / "results"
+
+UI_DIR = ROOT_DIR / "ui"
+UI_STATIC_DIR = UI_DIR / "static"
+
+DOCS_DIR = ROOT_DIR / "docs"
+
+DATASET_DIRS = {
+    "small": DATA_SMALL_DIR,
+    "medium": DATA_MEDIUM_DIR,
+    "large": DATA_LARGE_DIR,
+    "manual_20": DATA_MANUAL_DIR,
+}
+
+CLAUSES_FILE = "clauses.json"
+EDGES_FILE = "edges.json"
+GOLD_FILE = "gold.json"
+QUERIES_FILE = "queries.json"
+META_FILE = "meta.json"
+
+# ---------------------------------------------------------------------------
+# Reproducibility
+# ---------------------------------------------------------------------------
+SEED = 1404  # fixed master seed for data generation and all experiments
+DATASET_VERSION = "1.0.0"
+
+# ---------------------------------------------------------------------------
+# Dataset parameters
+# ---------------------------------------------------------------------------
+DATASET_TARGET_CLAUSES = {
+    "small": 100,
+    "medium": 1000,
+    "large": 10000,
+}
+MANUAL_DOC_COUNT = 20
+
+# Scenario instances per scenario tag (S1..S14) per dataset.
+SCENARIO_INSTANCES = {
+    "small": 1,
+    "medium": 8,
+    "large": 40,
+}
+SCENARIO_TAGS = [f"S{i}" for i in range(1, 15)]
+MIN_SCENARIO_SAMPLES_MEDIUM = 5
+
+QUERY_COUNTS = {
+    "small": 40,
+    "medium": 50,
+    "large": 60,
+}
+
+# Default reference date ("today") used for gold computation and as_of filtering.
+DEFAULT_AS_OF = "1404/09/30"
+
+# ---------------------------------------------------------------------------
+# Semantic / inference parameters
+# ---------------------------------------------------------------------------
+ALLOW_REVIVAL_DEFAULT = False
+
+RELATION_TYPES = ("repeal", "amend", "supplement", "exception", "supersede")
+SCOPE_TYPES = ("full", "partial")
+CLAUSE_TYPES = ("بند", "تبصره", "ماده")
+STATUS_STATES = ("valid", "repealed", "amended", "superseded", "unknown")
+
+# Persian status labels (UI / explanations)
+STATUS_LABELS_FA = {
+    "valid": "معتبر",
+    "repealed": "منسوخ",
+    "amended": "اصلاح‌شده",
+    "superseded": "جایگزین‌شده",
+    "unknown": "نامشخص",
+}
+
+# Retrieval defaults (used by M6, centralized here for reproducibility)
+BM25_K1 = 1.5
+BM25_B = 0.75
+LSA_COMPONENTS = 64
+RRF_C = 60
+EMBEDDING_MODEL_NAME = "intfloat/multilingual-e5-small"
+
+# Ollama (M4 / M15) — local only, graceful fallback when unavailable
+OLLAMA_BASE_URL = "http://127.0.0.1:11434"
+OLLAMA_MODELS = ("qwen2.5:7b", "gemma3:4b")
+LLM_TEMPERATURE = 0.0
+
+# ---------------------------------------------------------------------------
+# Logging
+# ---------------------------------------------------------------------------
+LOG_FORMAT = "%(asctime)s | %(levelname)s | %(name)s | %(message)s"
+LOG_LEVEL = logging.INFO
+
+
+def get_logger(name: str) -> logging.Logger:
+    """Return a module logger with a single shared stream handler."""
+    logger = logging.getLogger(name)
+    if not logger.handlers:
+        handler = logging.StreamHandler(sys.stderr)
+        handler.setFormatter(logging.Formatter(LOG_FORMAT))
+        logger.addHandler(handler)
+        logger.setLevel(LOG_LEVEL)
+        logger.propagate = False
+    return logger

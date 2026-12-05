@@ -1,0 +1,1039 @@
+{
+ "doc_00001_c01": {
+  "state": "repealed",
+  "current_text": "سقف مرخصی استحقاقی سالانه کارکنان 226 روز کاری است.",
+  "reason_edges": [
+   {
+    "source": "doc_00002_c01",
+    "target": "doc_00001_c01",
+    "relation_type": "repeal",
+    "date": "1399/07/17",
+    "effective_date": "1399/07/17",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S1",
+  "version_chain": []
+ },
+ "doc_00002_c01": {
+  "state": "valid",
+  "current_text": "مرخصی استعلاجی بیش از 265 روز منوط به تأیید کمیسیون پزشکی است. بند ۱ بخشنامه شماره ۱۳۹۹/۱۰۱ مورخ ۱۳۹۹/۰۲/۰۹ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00003_c01": {
+  "state": "repealed",
+  "current_text": "برای ارتقا به مرتبه بالاتر حداقل 3 مقاله علمی-پژوهشی لازم است.",
+  "reason_edges": [
+   {
+    "source": "doc_00004_c01",
+    "target": "doc_00003",
+    "relation_type": "repeal",
+    "date": "1401/08/01",
+    "effective_date": "1401/08/01",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S2",
+  "version_chain": []
+ },
+ "doc_00003_c02": {
+  "state": "repealed",
+  "current_text": "بررسی پرونده ارتقا هر 80 روز یک‌بار در کمیته انجام می‌شود.",
+  "reason_edges": [
+   {
+    "source": "doc_00004_c01",
+    "target": "doc_00003",
+    "relation_type": "repeal",
+    "date": "1401/08/01",
+    "effective_date": "1401/08/01",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S2",
+  "version_chain": []
+ },
+ "doc_00003_c03": {
+  "state": "repealed",
+  "current_text": "افزایش پایه سالانه 20 درصد برای اعضای واجد شرایط اعمال می‌شود.",
+  "reason_edges": [
+   {
+    "source": "doc_00004_c01",
+    "target": "doc_00003",
+    "relation_type": "repeal",
+    "date": "1401/08/01",
+    "effective_date": "1401/08/01",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S2",
+  "version_chain": []
+ },
+ "doc_00003_c04": {
+  "state": "repealed",
+  "current_text": "افزایش پایه سالانه 11 درصد برای اعضای واجد شرایط اعمال می‌شود.",
+  "reason_edges": [
+   {
+    "source": "doc_00004_c01",
+    "target": "doc_00003",
+    "relation_type": "repeal",
+    "date": "1401/08/01",
+    "effective_date": "1401/08/01",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S2",
+  "version_chain": []
+ },
+ "doc_00003_c05": {
+  "state": "repealed",
+  "current_text": "بررسی پرونده ارتقا هر 310 روز یک‌بار در کمیته انجام می‌شود.",
+  "reason_edges": [
+   {
+    "source": "doc_00004_c01",
+    "target": "doc_00003",
+    "relation_type": "repeal",
+    "date": "1401/08/01",
+    "effective_date": "1401/08/01",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S2",
+  "version_chain": []
+ },
+ "doc_00004_c01": {
+  "state": "valid",
+  "current_text": "برای ارتقا به مرتبه بالاتر حداقل 9 مقاله علمی-پژوهشی لازم است. بخشنامه شماره ۱۴۰۱/۱۰۳ مورخ ۱۴۰۱/۰۴/۱۹ و کلیه بندهای آن به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00005_c01": {
+  "state": "amended",
+  "current_text": "رمز عبور سامانه‌ها باید هر 34 روز یک‌بار تغییر کند.",
+  "reason_edges": [
+   {
+    "source": "doc_00006_c01",
+    "target": "doc_00005_c01",
+    "relation_type": "amend",
+    "date": "1401/03/11",
+    "effective_date": "1401/03/11",
+    "scope": "partial",
+    "new_text": "رمز عبور سامانه‌ها باید هر 34 روز یک‌بار تغییر کند.",
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S3",
+  "version_chain": [
+   {
+    "date": "1400/10/25",
+    "text": "دسترسی سطح 9 تنها با تأیید مدیر فناوری اطلاعات مجاز است.",
+    "source": "doc_00005_c01"
+   },
+   {
+    "date": "1401/03/11",
+    "text": "رمز عبور سامانه‌ها باید هر 34 روز یک‌بار تغییر کند.",
+    "source": "doc_00006_c01"
+   }
+  ]
+ },
+ "doc_00006_c01": {
+  "state": "valid",
+  "current_text": "حداقل طول رمز عبور 7 نویسه است. بند ۱ بخشنامه شماره ۱۴۰۰/۱۰۵ مورخ ۱۴۰۰/۱۰/۲۵ به شرح زیر اصلاح می‌شود: «رمز عبور سامانه‌ها باید هر 34 روز یک‌بار تغییر کند.»",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00007_c01": {
+  "state": "repealed",
+  "current_text": "افزایش سالانه حقوق 12 درصد اعمال می‌شود.",
+  "reason_edges": [
+   {
+    "source": "doc_00008_c01",
+    "target": "doc_00007_c01",
+    "relation_type": "repeal",
+    "date": "1401/10/07",
+    "effective_date": "1401/10/07",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S4",
+  "version_chain": []
+ },
+ "doc_00008_c01": {
+  "state": "repealed",
+  "current_text": "سقف اضافه‌کاری ماهانه کارکنان 117 ساعت است. ماده ۱ بخشنامه شماره ۱۴۰۱/۱۰۷ مورخ ۱۴۰۱/۰۷/۰۴ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [
+   {
+    "source": "doc_00009_c01",
+    "target": "doc_00008_c01",
+    "relation_type": "repeal",
+    "date": "1402/02/10",
+    "effective_date": "1402/02/10",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S4",
+  "version_chain": []
+ },
+ "doc_00009_c01": {
+  "state": "valid",
+  "current_text": "افزایش سالانه حقوق 7 درصد اعمال می‌شود. بند ۱ بخشنامه شماره ۱۴۰۱/۱۰۸ مورخ ۱۴۰۱/۱۰/۰۷ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00010_c01": {
+  "state": "repealed",
+  "current_text": "افزایش سالانه حقوق 7 درصد اعمال می‌شود.",
+  "reason_edges": [
+   {
+    "source": "doc_00011_c01",
+    "target": "doc_00010_c01",
+    "relation_type": "amend",
+    "date": "1399/01/22",
+    "effective_date": "1399/01/22",
+    "scope": "partial",
+    "new_text": "حق مسکن ماهانه 7723 هزار ریال تعیین می‌گردد.",
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "doc_00012_c01",
+    "target": "doc_00010_c01",
+    "relation_type": "amend",
+    "date": "1399/05/29",
+    "effective_date": "1399/05/29",
+    "scope": "partial",
+    "new_text": "افزایش سالانه حقوق 18 درصد اعمال می‌شود.",
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "doc_00013_c01",
+    "target": "doc_00010_c01",
+    "relation_type": "repeal",
+    "date": "1399/09/18",
+    "effective_date": "1399/09/18",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S5",
+  "version_chain": []
+ },
+ "doc_00011_c01": {
+  "state": "valid",
+  "current_text": "افزایش سالانه حقوق 8 درصد اعمال می‌شود. ماده ۱ بخشنامه شماره ۱۳۹۸/۱۱۰ مورخ ۱۳۹۸/۰۹/۱۵ به شرح زیر اصلاح می‌شود: «حق مسکن ماهانه 7723 هزار ریال تعیین می‌گردد.»",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00012_c01": {
+  "state": "valid",
+  "current_text": "حق مسکن ماهانه 7363 هزار ریال تعیین می‌گردد. ماده ۱ بخشنامه شماره ۱۳۹۸/۱۱۰ مورخ ۱۳۹۸/۰۹/۱۵ به شرح زیر اصلاح می‌شود: «افزایش سالانه حقوق 18 درصد اعمال می‌شود.»",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00013_c01": {
+  "state": "valid",
+  "current_text": "سقف اضافه‌کاری ماهانه کارکنان 213 ساعت است. ماده ۱ بخشنامه شماره ۱۳۹۸/۱۱۰ مورخ ۱۳۹۸/۰۹/۱۵ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00014_c01": {
+  "state": "repealed",
+  "current_text": "دانشجوی با معدل کمتر از 8 مشروط محسوب می‌شود.",
+  "reason_edges": [
+   {
+    "source": "doc_00015_c01",
+    "target": "doc_00014_c01",
+    "relation_type": "repeal",
+    "date": "1399/07/12",
+    "effective_date": "1399/07/12",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S6",
+  "version_chain": []
+ },
+ "doc_00014_c02": {
+  "state": "repealed",
+  "current_text": "مهلت حذف و اضافه درس‌ها 279 روز پس از شروع ترم است.",
+  "reason_edges": [
+   {
+    "source": "doc_00015_c01",
+    "target": "doc_00014_c01",
+    "relation_type": "repeal",
+    "date": "1399/07/12",
+    "effective_date": "1399/07/12",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S6",
+  "version_chain": []
+ },
+ "doc_00015_c01": {
+  "state": "valid",
+  "current_text": "مهلت حذف و اضافه درس‌ها 187 روز پس از شروع ترم است. ماده ۱ بخشنامه شماره ۱۳۹۹/۱۱۴ مورخ ۱۳۹۹/۰۵/۲۷ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00016_c01": {
+  "state": "valid",
+  "current_text": "مهلت حذف و اضافه درس‌ها 195 روز پس از شروع ترم است.",
+  "reason_edges": [],
+  "scenario_tag": "S7",
+  "version_chain": []
+ },
+ "doc_00017_c01": {
+  "state": "valid",
+  "current_text": "دانشجوی با معدل کمتر از 7 مشروط محسوب می‌شود. این بند به‌عنوان الحاقیه به بند ۱ بخشنامه شماره ۱۴۰۱/۱۱۶ مورخ ۱۴۰۱/۱۲/۰۹ اضافه می‌شود و اعتبار آن را تغییر نمی‌دهد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00018_c01": {
+  "state": "unknown",
+  "current_text": "معدل کل متقاضی انتقال نباید کمتر از 9 باشد. ماده ۱ بخشنامه شماره ۱۴۰۰/۱۱۹ مورخ ۱۴۰۰/۱۱/۱۰ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [
+   {
+    "source": "doc_00018_c01",
+    "target": "doc_00019_c01",
+    "relation_type": "repeal",
+    "date": "1400/11/10",
+    "effective_date": "1400/11/10",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "doc_00019_c01",
+    "target": "doc_00018_c01",
+    "relation_type": "repeal",
+    "date": "1400/11/10",
+    "effective_date": "1400/11/10",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S8",
+  "version_chain": []
+ },
+ "doc_00019_c01": {
+  "state": "unknown",
+  "current_text": "درخواست انتقال باید 312 روز پیش از شروع ترم ثبت شود. بند ۱ بخشنامه شماره ۱۴۰۰/۱۱۸ مورخ ۱۴۰۰/۱۱/۱۰ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [
+   {
+    "source": "doc_00018_c01",
+    "target": "doc_00019_c01",
+    "relation_type": "repeal",
+    "date": "1400/11/10",
+    "effective_date": "1400/11/10",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "doc_00019_c01",
+    "target": "doc_00018_c01",
+    "relation_type": "repeal",
+    "date": "1400/11/10",
+    "effective_date": "1400/11/10",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S8",
+  "version_chain": []
+ },
+ "doc_00020_c01": {
+  "state": "valid",
+  "current_text": "مرخصی استعلاجی بیش از 179 روز منوط به تأیید کمیسیون پزشکی است. بند ۱ بخشنامه شماره ۹۹۹۹/۹۹۹ مورخ ۱۴۰۰/۰۱/۰۱ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": "S9",
+  "version_chain": []
+ },
+ "doc_00021_c01": {
+  "state": "unknown",
+  "current_text": "دسترسی سطح 10 تنها با تأیید مدیر فناوری اطلاعات مجاز است. بند ۱ بخشنامه شماره ۱۴۰۱/۱۲۲ مورخ ۱۴۰۱/۱۱/۱۴ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [
+   {
+    "source": "doc_00021_c01",
+    "target": "doc_00022_c01",
+    "relation_type": "repeal",
+    "date": "1401/07/16",
+    "effective_date": "1401/07/16",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "doc_00022_c01",
+    "target": "doc_00023_c01",
+    "relation_type": "repeal",
+    "date": "1401/11/14",
+    "effective_date": "1401/11/14",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "doc_00023_c01",
+    "target": "doc_00021_c01",
+    "relation_type": "repeal",
+    "date": "1402/04/01",
+    "effective_date": "1402/04/01",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S10",
+  "version_chain": []
+ },
+ "doc_00022_c01": {
+  "state": "unknown",
+  "current_text": "حداقل طول رمز عبور 12 نویسه است. بند ۱ بخشنامه شماره ۱۴۰۲/۱۲۳ مورخ ۱۴۰۲/۰۴/۰۱ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [
+   {
+    "source": "doc_00021_c01",
+    "target": "doc_00022_c01",
+    "relation_type": "repeal",
+    "date": "1401/07/16",
+    "effective_date": "1401/07/16",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "doc_00022_c01",
+    "target": "doc_00023_c01",
+    "relation_type": "repeal",
+    "date": "1401/11/14",
+    "effective_date": "1401/11/14",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "doc_00023_c01",
+    "target": "doc_00021_c01",
+    "relation_type": "repeal",
+    "date": "1402/04/01",
+    "effective_date": "1402/04/01",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S10",
+  "version_chain": []
+ },
+ "doc_00023_c01": {
+  "state": "unknown",
+  "current_text": "دسترسی سطح 11 تنها با تأیید مدیر فناوری اطلاعات مجاز است. بند ۱ بخشنامه شماره ۱۴۰۱/۱۲۱ مورخ ۱۴۰۱/۰۷/۱۶ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [
+   {
+    "source": "doc_00021_c01",
+    "target": "doc_00022_c01",
+    "relation_type": "repeal",
+    "date": "1401/07/16",
+    "effective_date": "1401/07/16",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "doc_00022_c01",
+    "target": "doc_00023_c01",
+    "relation_type": "repeal",
+    "date": "1401/11/14",
+    "effective_date": "1401/11/14",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   },
+   {
+    "source": "doc_00023_c01",
+    "target": "doc_00021_c01",
+    "relation_type": "repeal",
+    "date": "1402/04/01",
+    "effective_date": "1402/04/01",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S10",
+  "version_chain": []
+ },
+ "doc_00024_c01": {
+  "state": "valid",
+  "current_text": "مرخصی استعلاجی بیش از 252 روز منوط به تأیید کمیسیون پزشکی است.",
+  "reason_edges": [],
+  "scenario_tag": "S11",
+  "version_chain": []
+ },
+ "doc_00025_c01": {
+  "state": "valid",
+  "current_text": "درخواست مرخصی باید 3 روز پیش از شروع به تصویب مدیر برسد. بند ۱ بخشنامه شماره ۱۳۹۹/۱۲۴ مورخ ۱۳۹۹/۰۹/۲۲ به‌طور کامل لغو می‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00026_c01": {
+  "state": "valid",
+  "current_text": "خریدهای بالای 7998 میلیون ریال باید از طریق مناقصه عمومی انجام شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00027_c01": {
+  "state": "valid",
+  "current_text": "ارزیابی پیمانکاران هر 300 روز یک‌بار بازنگری می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00028_c01": {
+  "state": "valid",
+  "current_text": "ارزیابی پیمانکاران هر 197 روز یک‌بار بازنگری می‌شود. کلیه مقررات مغایر با این بخشنامه ملغی است.",
+  "reason_edges": [],
+  "scenario_tag": "S12",
+  "version_chain": []
+ },
+ "doc_00029_c01": {
+  "state": "valid",
+  "current_text": "افزایش پایه سالانه 5 درصد برای اعضای واجد شرایط اعمال می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": "S13",
+  "version_chain": []
+ },
+ "doc_00030_c01": {
+  "state": "valid",
+  "current_text": "افزایش پایه سالانه 5 درصد برای اعضای واجد شرایط اعمال می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": "S13",
+  "version_chain": []
+ },
+ "doc_00031_c01": {
+  "state": "valid",
+  "current_text": "افزایش پایه سالانه 5 درصد برای اعضای واجد شرایط اعمال می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": "S13",
+  "version_chain": []
+ },
+ "doc_00032_c01": {
+  "state": "repealed",
+  "current_text": "حداکِثِر 1۲ طرح پژوهشی هم‌زمان برای هر عضو هیئت علمي مجاز است.",
+  "reason_edges": [
+   {
+    "source": "doc_00033_c01",
+    "target": "doc_00032_c01",
+    "relation_type": "repeal",
+    "date": "1398/07/09",
+    "effective_date": "1398/07/09",
+    "scope": "full",
+    "new_text": null,
+    "confidence": 1.0,
+    "low_confidence_flag": false
+   }
+  ],
+  "scenario_tag": "S14",
+  "version_chain": []
+ },
+ "doc_00033_c01": {
+  "state": "valid",
+  "current_text": "سقف گرُنت پژوهشی‌سُالانه اعضای هيئت علمی ٢٨٩٤ ميلیون ریال است. بند ١ بخشنامَهُ شمَاره ۱۳۹۸/١۳۲ مورخ ۱٣۹۸/۰٤/٠٦ به‌طور کامل لُغو مي گردد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00034_c01": {
+  "state": "valid",
+  "current_text": "مهلت تسلیم اظهارنامه مالیاتی 166 روز پس از پایان سال مالی است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00034_c02": {
+  "state": "valid",
+  "current_text": "مهلت تسلیم اظهارنامه مالیاتی 44 روز پس از پایان سال مالی است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00034_c03": {
+  "state": "valid",
+  "current_text": "بخشودگی جرایم تا سقف 7423 میلیون ریال تفویض می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00034_c04": {
+  "state": "valid",
+  "current_text": "جریمه تأخیر پرداخت مالیات 4 درصد مبلغ اصلی است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00034_c05": {
+  "state": "valid",
+  "current_text": "جریمه تأخیر پرداخت مالیات 5 درصد مبلغ اصلی است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00035_c01": {
+  "state": "valid",
+  "current_text": "ارائه 7 ضامن معتبر برای دریافت وام الزامی است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00035_c02": {
+  "state": "valid",
+  "current_text": "نرخ سود تسهیلات 21 درصد و بازپرداخت آن حداکثر 18 ماه است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00035_c03": {
+  "state": "valid",
+  "current_text": "نرخ سود تسهیلات 15 درصد و بازپرداخت آن حداکثر 345 ماه است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00036_c01": {
+  "state": "valid",
+  "current_text": "حداکثر 12 طرح پژوهشی هم‌زمان برای هر عضو هیئت علمی مجاز است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00036_c02": {
+  "state": "valid",
+  "current_text": "سقف گرنت پژوهشی سالانه اعضای هیئت علمی 2259 میلیون ریال است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00036_c03": {
+  "state": "valid",
+  "current_text": "حداکثر 9 طرح پژوهشی هم‌زمان برای هر عضو هیئت علمی مجاز است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00036_c04": {
+  "state": "valid",
+  "current_text": "سقف گرنت پژوهشی سالانه اعضای هیئت علمی 1795 میلیون ریال است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00037_c01": {
+  "state": "valid",
+  "current_text": "برای ارتقا به مرتبه بالاتر حداقل 2 مقاله علمی-پژوهشی لازم است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00037_c02": {
+  "state": "valid",
+  "current_text": "بررسی پرونده ارتقا هر 182 روز یک‌بار در کمیته انجام می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00037_c03": {
+  "state": "valid",
+  "current_text": "بررسی پرونده ارتقا هر 154 روز یک‌بار در کمیته انجام می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00037_c04": {
+  "state": "valid",
+  "current_text": "بررسی پرونده ارتقا هر 108 روز یک‌بار در کمیته انجام می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00038_c01": {
+  "state": "valid",
+  "current_text": "دسترسی سطح 5 تنها با تأیید مدیر فناوری اطلاعات مجاز است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00038_c02": {
+  "state": "valid",
+  "current_text": "رمز عبور سامانه‌ها باید هر 303 روز یک‌بار تغییر کند.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00038_c03": {
+  "state": "valid",
+  "current_text": "حداقل طول رمز عبور 11 نویسه است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00038_c04": {
+  "state": "valid",
+  "current_text": "حداقل طول رمز عبور 4 نویسه است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00039_c01": {
+  "state": "valid",
+  "current_text": "سقف اضافه‌کاری ماهانه کارکنان 19 ساعت است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00039_c02": {
+  "state": "valid",
+  "current_text": "افزایش سالانه حقوق 22 درصد اعمال می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00039_c03": {
+  "state": "valid",
+  "current_text": "حق مسکن ماهانه 7913 هزار ریال تعیین می‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00039_c04": {
+  "state": "valid",
+  "current_text": "افزایش سالانه حقوق 6 درصد اعمال می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00039_c05": {
+  "state": "valid",
+  "current_text": "سقف اضافه‌کاری ماهانه کارکنان 244 ساعت است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00039_c06": {
+  "state": "valid",
+  "current_text": "افزایش سالانه حقوق 13 درصد اعمال می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00040_c01": {
+  "state": "valid",
+  "current_text": "حداقل طول رمز عبور 8 نویسه است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00040_c02": {
+  "state": "valid",
+  "current_text": "حداقل طول رمز عبور 5 نویسه است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00040_c03": {
+  "state": "valid",
+  "current_text": "رمز عبور سامانه‌ها باید هر 104 روز یک‌بار تغییر کند.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00040_c04": {
+  "state": "valid",
+  "current_text": "دسترسی سطح 9 تنها با تأیید مدیر فناوری اطلاعات مجاز است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00040_c05": {
+  "state": "valid",
+  "current_text": "حداقل طول رمز عبور 12 نویسه است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00041_c01": {
+  "state": "valid",
+  "current_text": "گزارش پیشرفت طرح باید هر 310 روز یک‌بار ارائه شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00041_c02": {
+  "state": "valid",
+  "current_text": "حداکثر 9 طرح پژوهشی هم‌زمان برای هر عضو هیئت علمی مجاز است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00041_c03": {
+  "state": "valid",
+  "current_text": "حداکثر 2 طرح پژوهشی هم‌زمان برای هر عضو هیئت علمی مجاز است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00042_c01": {
+  "state": "valid",
+  "current_text": "برای ارتقا به مرتبه بالاتر حداقل 5 مقاله علمی-پژوهشی لازم است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00042_c02": {
+  "state": "valid",
+  "current_text": "برای ارتقا به مرتبه بالاتر حداقل 4 مقاله علمی-پژوهشی لازم است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00042_c03": {
+  "state": "valid",
+  "current_text": "برای ارتقا به مرتبه بالاتر حداقل 12 مقاله علمی-پژوهشی لازم است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00042_c04": {
+  "state": "valid",
+  "current_text": "بررسی پرونده ارتقا هر 313 روز یک‌بار در کمیته انجام می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00043_c01": {
+  "state": "valid",
+  "current_text": "مهلت تسلیم اظهارنامه مالیاتی 126 روز پس از پایان سال مالی است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00043_c02": {
+  "state": "valid",
+  "current_text": "بخشودگی جرایم تا سقف 5430 میلیون ریال تفویض می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00043_c03": {
+  "state": "valid",
+  "current_text": "بخشودگی جرایم تا سقف 5381 میلیون ریال تفویض می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00043_c04": {
+  "state": "valid",
+  "current_text": "بخشودگی جرایم تا سقف 2913 میلیون ریال تفویض می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00044_c01": {
+  "state": "valid",
+  "current_text": "بخشودگی جرایم تا سقف 7991 میلیون ریال تفویض می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00044_c02": {
+  "state": "valid",
+  "current_text": "بخشودگی جرایم تا سقف 5171 میلیون ریال تفویض می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00044_c03": {
+  "state": "valid",
+  "current_text": "بخشودگی جرایم تا سقف 1219 میلیون ریال تفویض می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00044_c04": {
+  "state": "valid",
+  "current_text": "بخشودگی جرایم تا سقف 1445 میلیون ریال تفویض می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00045_c01": {
+  "state": "valid",
+  "current_text": "حق مسکن ماهانه 945 هزار ریال تعیین می‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00045_c02": {
+  "state": "valid",
+  "current_text": "حق مسکن ماهانه 5967 هزار ریال تعیین می‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00045_c03": {
+  "state": "valid",
+  "current_text": "افزایش سالانه حقوق 12 درصد اعمال می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00045_c04": {
+  "state": "valid",
+  "current_text": "حق مسکن ماهانه 7887 هزار ریال تعیین می‌گردد.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00046_c01": {
+  "state": "valid",
+  "current_text": "ارائه 6 ضامن معتبر برای دریافت وام الزامی است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00046_c02": {
+  "state": "valid",
+  "current_text": "سقف تسهیلات 2058 میلیون ریال برای متقاضیان واجد شرایط تعیین می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00046_c03": {
+  "state": "valid",
+  "current_text": "ارائه 9 ضامن معتبر برای دریافت وام الزامی است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00047_c01": {
+  "state": "valid",
+  "current_text": "خریدهای بالای 7369 میلیون ریال باید از طریق مناقصه عمومی انجام شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00047_c02": {
+  "state": "valid",
+  "current_text": "ارزیابی پیمانکاران هر 292 روز یک‌بار بازنگری می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00047_c03": {
+  "state": "valid",
+  "current_text": "ارزیابی پیمانکاران هر 111 روز یک‌بار بازنگری می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00047_c04": {
+  "state": "valid",
+  "current_text": "ارزیابی پیمانکاران هر 193 روز یک‌بار بازنگری می‌شود.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00048_c01": {
+  "state": "valid",
+  "current_text": "بازنشستگی با حداقل 202 ماه سابقه پرداخت بیمه ممکن است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00048_c02": {
+  "state": "valid",
+  "current_text": "بازنشستگی با حداقل 321 ماه سابقه پرداخت بیمه ممکن است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00048_c03": {
+  "state": "valid",
+  "current_text": "سقف پوشش بیمه درمان تکمیلی 2076 میلیون ریال در سال است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00048_c04": {
+  "state": "valid",
+  "current_text": "حق بیمه سهم کارمند 4 درصد حقوق مبنا است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ },
+ "doc_00048_c05": {
+  "state": "valid",
+  "current_text": "حق بیمه سهم کارمند 23 درصد حقوق مبنا است.",
+  "reason_edges": [],
+  "scenario_tag": null,
+  "version_chain": []
+ }
+}

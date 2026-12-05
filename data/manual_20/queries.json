@@ -1,0 +1,194 @@
+[
+ {
+  "query_id": "mq_001",
+  "text": "بخشنامه شماره ۱۴۰۰/۳۰۱ درباره تسهیلات بانکی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_01_c01",
+   "m_doc_01_c02",
+   "m_doc_01_c03"
+  ],
+  "scenario_tag": "S14"
+ },
+ {
+  "query_id": "mq_002",
+  "text": "بخشنامه شماره ۱۴۰۱/۳۰۲ درباره تسهیلات بانکی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_02_c01",
+   "m_doc_02_c02"
+  ],
+  "scenario_tag": null
+ },
+ {
+  "query_id": "mq_003",
+  "text": "بخشنامه شماره ۱۴۰۰/۳۰۳ درباره تسهیلات بانکی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_03_c01",
+   "m_doc_03_c02",
+   "m_doc_03_c03"
+  ],
+  "scenario_tag": "S7"
+ },
+ {
+  "query_id": "mq_004",
+  "text": "بخشنامه شماره ۱۳۹۹/۳۰۴ درباره مرخصی کارکنان",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_04_c01",
+   "m_doc_04_c02",
+   "m_doc_04_c03"
+  ],
+  "scenario_tag": "S2"
+ },
+ {
+  "query_id": "mq_005",
+  "text": "بخشنامه شماره ۱۴۰۲/۳۰۵ درباره مرخصی کارکنان",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_05_c01"
+  ],
+  "scenario_tag": "S12"
+ },
+ {
+  "query_id": "mq_006",
+  "text": "بخشنامه شماره ۱۴۰۰/۳۰۶ درباره گرنت پژوهشی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_06_c01"
+  ],
+  "scenario_tag": "S3"
+ },
+ {
+  "query_id": "mq_007",
+  "text": "بخشنامه شماره ۱۴۰۱/۳۰۷ درباره گرنت پژوهشی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_07_c01"
+  ],
+  "scenario_tag": null
+ },
+ {
+  "query_id": "mq_008",
+  "text": "بخشنامه شماره ۱۴۰۰/۳۰۸ درباره تدارکات و خرید",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_08_c01"
+  ],
+  "scenario_tag": "S4"
+ },
+ {
+  "query_id": "mq_009",
+  "text": "بخشنامه شماره ۱۴۰۱/۳۰۹ درباره تدارکات و خرید",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_09_c01"
+  ],
+  "scenario_tag": "S4"
+ },
+ {
+  "query_id": "mq_010",
+  "text": "بخشنامه شماره ۱۴۰۲/۳۱۰ درباره تدارکات و خرید",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_10_c01",
+   "m_doc_10_c02"
+  ],
+  "scenario_tag": "S9"
+ },
+ {
+  "query_id": "mq_011",
+  "text": "بخشنامه شماره ۱۳۹۹/۳۱۱ درباره حقوق و دستمزد",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_11_c01"
+  ],
+  "scenario_tag": "S5"
+ },
+ {
+  "query_id": "mq_012",
+  "text": "بخشنامه شماره ۱۴۰۱/۳۱۲ درباره حقوق و دستمزد",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_12_c01"
+  ],
+  "scenario_tag": null
+ },
+ {
+  "query_id": "mq_013",
+  "text": "بخشنامه شماره ۱۴۰۲/۳۱۳ درباره حقوق و دستمزد",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_13_c01",
+   "m_doc_13_c02"
+  ],
+  "scenario_tag": null
+ },
+ {
+  "query_id": "mq_014",
+  "text": "بخشنامه شماره ۱۴۰۰/۳۱۴ درباره مقررات آموزشی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_14_c01",
+   "m_doc_14_c02"
+  ],
+  "scenario_tag": "S6"
+ },
+ {
+  "query_id": "mq_015",
+  "text": "بخشنامه شماره ۱۴۰۲/۳۱۵ درباره مقررات آموزشی",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_15_c01",
+   "m_doc_15_c02"
+  ],
+  "scenario_tag": null
+ },
+ {
+  "query_id": "mq_016",
+  "text": "بخشنامه شماره ۱۴۰۱/۳۱۶ درباره رفاه و بیمه",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_16_c01",
+   "m_doc_16_c02"
+  ],
+  "scenario_tag": "S8"
+ },
+ {
+  "query_id": "mq_017",
+  "text": "بخشنامه شماره ۱۴۰۰/۳۱۷ درباره امنیت فناوری اطلاعات",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_17_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "mq_018",
+  "text": "بخشنامه شماره ۱۴۰۱/۳۱۸ درباره امنیت فناوری اطلاعات",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_18_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "mq_019",
+  "text": "بخشنامه شماره ۱۴۰۲/۳۱۹ درباره امنیت فناوری اطلاعات",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_19_c01"
+  ],
+  "scenario_tag": "S10"
+ },
+ {
+  "query_id": "mq_020",
+  "text": "بخشنامه شماره ۱۴۰۳/۳۲۰ درباره مالیات",
+  "as_of": null,
+  "relevant_clause_ids": [
+   "m_doc_20_c01"
+  ],
+  "scenario_tag": null
+ }
+]

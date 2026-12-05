@@ -1,0 +1,26 @@
+{
+ "dataset": "medium",
+ "version": "1.0.0",
+ "seed": 1404,
+ "as_of": "1404/09/30",
+ "doc_count": 415,
+ "clause_count": 1000,
+ "edge_count": 142,
+ "query_count": 50,
+ "scenario_counts": {
+  "S1": 8,
+  "S2": 40,
+  "S3": 8,
+  "S4": 16,
+  "S5": 8,
+  "S6": 16,
+  "S7": 8,
+  "S8": 16,
+  "S9": 8,
+  "S10": 24,
+  "S11": 8,
+  "S12": 8,
+  "S13": 29,
+  "S14": 8
+ }
+}

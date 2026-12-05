@@ -1,0 +1,1 @@
+"""M2: synthetic data generation with ground-truth-derived gold labels."""
