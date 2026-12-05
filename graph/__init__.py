@@ -1,0 +1,1 @@
+"""Reference graph package (M5). Hand-written, no external graph libraries."""

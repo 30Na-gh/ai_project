@@ -4,7 +4,7 @@
 
 ## Status Summary
 - [x] Phase 1: Infrastructure, Schema & Synthetic Data Generator (M0, M1, M2)
-- [ ] Phase 2: Reference Graph, Status Inference & Explanations (M5, M8, M9 + S1–S14)
+- [x] Phase 2: Reference Graph, Status Inference & Explanations (M5, M8, M9 + S1–S14)
 - [ ] Phase 3: Preprocessing, Extraction, Retrieval, Graph Expansion & Validation (M3, M4, M6, M7, M10)
 - [ ] Phase 4: Thin FastAPI Layer & Offline RTL Web UI (M16, M11)
 - [ ] Phase 5: Evaluation Suite E1–E6, E2E Tests & Final Docs (M12, M13, M14)
@@ -35,10 +35,23 @@
 - Phase 2 NOT started (strict phase isolation respected).
 
 ## Phase 2 Log
-- Status: Pending
+- Status: COMPLETE (2026-12-05) — `pytest -v`: **387 passed, 0 failed, 0 errors** (184 Phase 1 + 203 new); `verify_phase.ps1`: all PASS (zero forbidden libraries, zero CDN links).
 - Files created:
+  - `graph/__init__.py`, `graph/ref_graph.py` (M5) — hand-written `@dataclass Graph` (NO graph libraries): adjacency dicts `out_edges`/`in_edges` over **expanded** edges; UTF-8 JSON load/save; S2 full-circular repeal auto-expansion to every clause with provenance link back to the original doc-level edge; incremental `add_document()`/`remove_document()` (re-indexes, resolves previously dangling targets); `validate_health()` (dangling S9, cycles S10, invalid Jalali dates with Persian errors); `stats()` (node/edge counts, relation distribution, max/avg chain length via SCC-condensation longest-path DP). Includes hand-written **iterative Tarjan SCC** `strongly_connected_components(nodes, adj)` (safe for 10k+ nodes, reused by M8).
+  - `inference/__init__.py`, `inference/engine.py` (M8) — pure Python: temporal **Forward Chaining** to fixed point (main), goal-driven **Backward Chaining** with memoization + active-path cycle detection + `ProofTree`, and **Greedy** baseline (newest effective date wins; intentionally no cycle/cascade logic). Enforces all `docs/semantics.md` rules: S1 explicit repeal, S2 expansion (reasons stay doc-level), S3/S5 chronological amendments (`current_text` + `version_chain`, later repeal overrides), S4 no-revival default (`allow_revival` toggle recomputes to fixed point), S6 tabsera cascade + exception exemption (cites parent repeal), S7 supplement neutrality (never in reasons), S8 same-date mutual repeal → `unknown`, S9 dangling ignored without crash, S10 cycles → `unknown` (SCC; also propagated to affected dependents), S11 `as_of` filtering (`as_of=None` → `config.DEFAULT_AS_OF`). Repeal is terminal (later amendments never revive).
+  - `inference/explainer.py` (M9) — `explain(status, graph, clause_id=None) -> dict`: Persian reason sentences per state (direct repeal citation, doc-level repeal, tabsera cascade «به تبع لغو بند والد», exception exemption, amendment with last-date, supersede, same-date conflict «تعارض», cycle «ارجاع حلقوی»), `version_chain`, structured `citations` + serialized `reason_edges` for UI; `fa_digits()` helper. Engine fills `Status.explanation_text` from it.
+  - Tests: `tests/test_ref_graph.py` (17), `tests/test_explainer.py` (14), `tests/test_inference_unit.py` (36), `tests/test_inference_scenarios.py` (136).
+- Files modified:
+  - `config.py` — added `RELATION_LABELS_FA` (Persian relation labels for M9/UI).
+  - `tests/data_utils.py` — added crafted-graph helpers `make_clause(...)`, `make_edge(...)` for unit tests.
 - Key interfaces / paths:
-- Test summary:
+  - `graph.ref_graph.Graph` — fields `clauses: dict[str, Clause]`, `edges: list[Edge]` (original order), `out_edges`/`in_edges: dict[str, list[Edge]]`, `doc_clauses`, `expanded_edges`; methods `load(clauses_path, edges_path)`, `from_dataset(name)`, `save(clauses_path, edges_path)`, `add_document(clauses, edges=None) -> list[str]`, `remove_document(doc_id) -> list[str]`, `origin_of(edge) -> Edge`, `origin_index(edge) -> int`, `children_map()`, `find_cycles()`, `validate_health() -> dict`, `stats() -> dict`. Constant `STATE_CHANGING = ("repeal", "amend", "supersede")`.
+  - `inference.engine.infer(subgraph, method="forward", as_of=None, allow_revival=config.ALLOW_REVIVAL_DEFAULT) -> dict[str, Status]` (SPEC §5 contract; methods: `forward`/`forward_chaining`, `backward`/`backward_chaining`, `greedy`; invalid method → Persian `ValueError`).
+  - `inference.engine.forward_chain(graph, as_of=None, allow_revival=False) -> dict[str, Status]`; `backward_chain(graph, as_of=None, allow_revival=False) -> tuple[dict[str, Status], dict[str, ProofTree]]`; `greedy(graph, as_of=None, allow_revival=False) -> dict[str, Status]`; `@dataclass ProofTree(clause_id, state, rule, edges, children)` (rules: `default_valid`, `repeal`, `amend`, `supersede`, `cycle`, `unknown_source`, `revival`, `cascade`, `exception`).
+  - `inference.explainer.explain(status, graph, clause_id=None) -> dict` (keys: `clause_id`, `state`, `state_label_fa`, `explanation_text`, `current_text`, `version_chain`, `confidence`, `reason_edges`, `citations`).
+- F1 verification: parameterized suite asserts hand-written **Macro-F1 = 1.0** AND exact per-clause match (state, `current_text`, ordered `reason_edges` keys, `version_chain`) for **every S1–S14 tag × {forward, backward} × {small, medium, large, manual_20}** (112 tests), plus full-dataset exact-gold match (8 tests) and forward/backward equivalence (4 tests). S8/S9/S10 exact defined behavior, S11 `as_of` toggle, and S2 doc-level reason convention explicitly re-tested.
+- Test summary: 387 total — Phase 1: 184; Phase 2: test_ref_graph 17, test_explainer 14, test_inference_unit 36 (revival fixed point incl. 8-chain forward/backward agreement, supersede, multi-level cascade, greedy naivety, ProofTree rules, confidence, invalid method), test_inference_scenarios 136.
+- Phase 3 NOT started (strict phase isolation respected).
 
 ## Phase 3 Log
 - Status: Pending

@@ -98,6 +98,15 @@ STATUS_LABELS_FA = {
     "unknown": "نامشخص",
 }
 
+# Persian relation labels (explanations / UI)
+RELATION_LABELS_FA = {
+    "repeal": "لغو",
+    "amend": "اصلاح",
+    "supplement": "الحاق",
+    "exception": "استثنا",
+    "supersede": "جایگزینی",
+}
+
 # Retrieval defaults (used by M6, centralized here for reproducibility)
 BM25_K1 = 1.5
 BM25_B = 0.75
