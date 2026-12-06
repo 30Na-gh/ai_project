@@ -1,0 +1,6 @@
+﻿method,positive_max_score_mean,positive_max_score_std,negative_max_score_mean,negative_max_score_std,calibrated_threshold,previous_threshold
+tfidf,0.4293,0.1264,0.0,0.0,0.10435,0.10435
+bm25,11.3024,2.5944,0.0,0.0,2.887534,2.887534
+lsa,0.7061,0.0971,0.0,0.0,0.213211,0.213211
+embedding,0.9081,0.0185,0.7953,0.0159,0.842762,0.842762
+rrf,0.0327,0.0001,0.0,0.0,0.016133,0.016133

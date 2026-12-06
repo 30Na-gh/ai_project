@@ -118,14 +118,15 @@ RRF_FUSION_METHODS = ("tfidf", "bm25")
 EMBEDDING_MODEL_NAME = "intfloat/multilingual-e5-small"
 EMBEDDING_FALLBACK_METHOD = "tfidf"  # graceful offline fallback when weights absent
 
-# M10 validation thresholds (initial defaults; recalibrated by E2 in Phase 5)
+# M10 validation thresholds (calibrated by E2: Youden's J over positive labeled
+# queries vs unrelated Persian negatives; see eval/results/e2_threshold_calibration.json)
 MIN_QUERY_CHARS = 3
 SIMILARITY_THRESHOLDS = {
-    "tfidf": 0.05,
-    "bm25": 1.0,
-    "lsa": 0.05,
-    "embedding": 0.35,
-    "rrf": 0.005,
+    "tfidf": 0.10435,
+    "bm25": 2.887534,
+    "lsa": 0.213211,
+    "embedding": 0.842762,
+    "rrf": 0.016133,
 }
 
 # M7 graph expansion

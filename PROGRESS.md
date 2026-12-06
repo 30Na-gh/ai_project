@@ -7,7 +7,7 @@
 - [x] Phase 2: Reference Graph, Status Inference & Explanations (M5, M8, M9 + S1–S14)
 - [x] Phase 3: Preprocessing, Extraction, Retrieval, Graph Expansion & Validation (M3, M4, M6, M7, M10)
 - [x] Phase 4: Thin FastAPI Layer & Offline RTL Web UI (M16, M11)
-- [ ] Phase 5: Evaluation Suite E1–E6, E2E Tests & Final Docs (M12, M13, M14)
+- [x] Phase 5: Evaluation Suite E1–E6, E2E Tests & Final Docs (M12, M13, M14)
 - [ ] Phase 6 (Optional): CSP, Genetic Algorithm & A* (M15)
 - [ ] Phase 7: Final Strict QA Audit
 
@@ -98,10 +98,28 @@
 - Phase 5 NOT started (strict phase isolation respected).
 
 ## Phase 5 Log
-- Status: Pending
+- Status: COMPLETE (2026-12-06) — `pytest -v`: **791 passed, 0 failed, 0 errors** (720 prior + 71 new); `verify_phase.sh`: all PASS (zero forbidden libraries, zero CDN links in `ui/`). `run.sh` smoke test: UI `/` 200, `/docs` 200, `/eval/results` serves real tables.
+- Environment: installed `matplotlib==3.11.2` (already pinned in `requirements.txt`; Agg backend, headless). Ollama server NOT running on this machine and `cache/extract/` empty → E1/E6 LLM rows recorded HONESTLY as `available=0` / `llm_offline=1` via the real graceful-fallback path (no fabricated outputs). Embedding experiments used the real local e5-small model (weights cached; `fallback_used=0` everywhere).
 - Files created:
-- Key interfaces / paths:
-- Test summary:
+  - `eval/__init__.py`, `eval/metrics.py` (M12) — hand-written pure-Python metrics: `precision(tp,fp)`, `recall(tp,fn)`, `f1_score(tp,fp,fn)`, `accuracy(y_true,y_pred)`, `macro_f1(y_true,y_pred,labels=None)` (mean over labels present in either list), `recall_at_k(ranked,relevant,k)`, `mrr(ranked,relevant)`, `repealed_as_valid_rate(gold_states,pred_states)` (over displayed clauses; primary safety metric), `citation_accuracy(gold_reasons,pred_reasons)` (exact reason-edge key SET match; vacuous 1.0), `current_text_accuracy`, `mean_std` (population), `confusion_counts`. Persian ValueError on length mismatch.
+  - `eval/run_experiments.py` (M12) — `run_all(results_dir=config.EVAL_RESULTS_DIR, seeds=(1404,2404,3404))`; per-experiment `run_e1..run_e6(seeds, collector, ...)`; `ErrorCollector` (real cases only, ≤8/category); `write_csv` (utf-8-sig), `grouped_bars` + matplotlib charts; `summarize` (mean/std/n_seeds per dataset×method×metric → `summary.csv`); `ablate_temporal(graph,seed)` (seeded permutation of the effective_date multiset) and `ablate_partial_amendment(graph)` (drops partial-scope amend edges); `pipeline_cards`/`evaluate_cards` E2E helpers reusing `api.services.validity_closure`/`induced_subgraph`; `_calibrate_threshold` (Youden's J over midpoint candidates, positives = labeled queries, negatives = 5 unrelated valid Persian queries). **Optimality assert**: runner raises RuntimeError unless Forward & Backward reach Macro-F1 = 1.0 on every dataset/seed. CLI: `python -m eval.run_experiments` (UTF-8 stdout/stderr reconfigure for Windows consoles).
+  - Real artifacts in `eval/results/` (ACTUAL run, exit 0): `e1_extraction.csv`, `e2_retrieval.csv`, `e2_threshold_calibration.csv/.json`, `e3_expansion.csv`, `e4_inference.csv`, `e4_scaling.csv`, `e5_end_to_end.csv`, `e6_ablation.csv`, `summary.csv`; 8 PNGs (`e1_extraction_f1`, `e2_retrieval`, `e3_expansion`, `e4_scaling` log-log 100/1k/10k, `e4_status_f1`, `e5_end_to_end`, `e6_ablation`, `e6_runtime_memory`); `error_analysis.json` + Persian `error_analysis.md` — **79 real cases in 13 categories** (≥10 required).
+  - `tests/test_metrics.py` (30, hand-computed values), `tests/test_e2e.py` (13, M13 E2E), `tests/test_eval_artifacts.py` (28, artifact integrity + runner smoke).
+  - `run.sh` / `run.bat` (M14) — one-line offline launch: pick `.venv` python (Windows/Linux layouts) else system python → `uvicorn api.app:app --host 127.0.0.1 --port 8000`.
+  - `README.md` (M14) — quick start, setup, offline checklist, architecture, 6-step Persian demo guide, E1–E6 table, tests, limitations pointer.
+  - `docs/report_template.md` (M14) — problem formulation, algorithm justification, REAL E1–E6 tables (mean±std from `summary.csv`) + chart references, error-analysis summary, **Limitations** (synthetic data, implicit S12 partial, no-revival default, LLM offline at run time, S11 effective-date not in text, embedding weaker on templated corpus), **Future Work** with «ورودی شرایط متقاضی» (Applicant Conditions Input) STRICTLY as future work (not implemented).
+- Files modified:
+  - `config.py` — `SIMILARITY_THRESHOLDS` recalibrated from E2 (Youden's J): tfidf 0.05→**0.10435**, bm25 1.0→**2.887534**, lsa 0.05→**0.213211**, embedding 0.35→**0.842762**, rrf 0.005→**0.016133**. All 175 validator/API/retrieval/E2E tests re-verified against the new thresholds (GOOD_QUERY passes every method; unrelated query still rejected).
+- Key measured results (seeds 1404/2404/3404; details in CSVs):
+  - E1: Regex & Regex+NB edge F1 = 0.9400±0.0017 (recall 1.0 on all resolvable refs; precision loss = S9 synthetic dangling refs), NB 0.9204±0.0269; LLM offline (available=0, coverage 0).
+  - E2 (small mean): Recall@10 = 1.0 for TF-IDF/BM25/LSA/RRF, 0.8772 for Embedding; MRR 0.776–0.806 lexical vs 0.606 embedding; medium: RRF best (R@10 1.0), LSA degrades to 0.48. BM25 fastest (~0.07 ms/query).
+  - E3: repealing-clause Recall = **1.0 for ALL 6 strategies** (full reverse safety closure never budget-pruned); strategies differ only in display nodes (~11–13.6) and runtime (~0.07–0.7 ms).
+  - E4: Forward & Backward **F1 = 1.0 / accuracy 1.0 / RAV 0.0** on small×3 seeds + medium + large (asserted); Greedy F1 ≈ 0.692–0.697, RAV up to 0.0909. Scaling (final run): forward 0.96/8.78/530.61 ms, backward 0.89/9.79/84.95 ms, greedy 0.58/6.76/282.34 ms at 100/1k/10k clauses.
+  - E5: Full no-LLM F1 = 1.0, RAV = 0.0, Citation = 1.0; BM25+Greedy F1 0.6241±0.0217, RAV 0.0909; BM25-only RAV = **1.0** (every repealed clause shown valid), Citation 0.0.
+  - E6: with-LLM (offline fallback) identical to no-LLM (F1 1.0); −expansion RAV **0.3333±0.2810** (max 0.7273 on seed 2404 — proves necessity of M7 reverse closure); −temporal F1 0.9056±0.0966, citation 0.1176; −partial-amendment F1 0.7471±0.0008, text acc 0.9844. Peak memory 62–97 KB (small) / 202–338 KB (medium); full_llm runtime ~2 s/query dominated by the 2 s offline probe.
+- E2E tests (M13): no-LLM pipeline matches gold for ALL 40 small queries (state + current_text), repealed citation keys == gold, amended version_chain == gold, S11 as_of flip, backward≡forward; LLM-cached mode via mocked Ollama transport → REAL disk cache → fully offline replay (cache_hits, offline=False) + warm-cache API `/search mode=llm` + empty-cache offline graceful fallback (Persian status); cross-endpoint flows (search→clause→graph, incremental repeal without retraining, no-revival chain, compare vs gold).
+- Test summary: 791 total — Phase 1: 184; Phase 2: 203; Phase 3: 259; Phase 4: 74; Phase 5: 71 (test_metrics 30, test_e2e 13, test_eval_artifacts 28).
+- Phase 6 NOT started (strict phase isolation respected).
 
 ## Phase 6 Log (Optional)
 - Status: Pending

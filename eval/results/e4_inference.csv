@@ -1,0 +1,16 @@
+﻿experiment,dataset,seed,method,n_clauses,accuracy,macro_f1,repealed_as_valid_rate,runtime_ms
+E4,small,1404,forward,100,1.0,1.0,0.0,0.96
+E4,small,1404,backward,100,1.0,1.0,0.0,0.89
+E4,small,1404,greedy,100,0.94,0.6949,0.0833,0.58
+E4,small,2404,forward,100,1.0,1.0,0.0,0.76
+E4,small,2404,backward,100,1.0,1.0,0.0,0.78
+E4,small,2404,greedy,100,0.94,0.6908,0.0909,0.5
+E4,small,3404,forward,100,1.0,1.0,0.0,0.77
+E4,small,3404,backward,100,1.0,1.0,0.0,0.76
+E4,small,3404,greedy,100,0.94,0.6908,0.0909,0.49
+E4,medium,1404,forward,1000,1.0,1.0,0.0,8.78
+E4,medium,1404,backward,1000,1.0,1.0,0.0,9.79
+E4,medium,1404,greedy,1000,0.956,0.6965,0.0465,6.76
+E4,large,1404,forward,10000,1.0,1.0,0.0,530.61
+E4,large,1404,backward,10000,1.0,1.0,0.0,84.95
+E4,large,1404,greedy,10000,0.9779,0.6965,0.0488,282.34
