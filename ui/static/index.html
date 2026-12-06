@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>موتور جستجوی بخشنامه با تشخیص اعتبار</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="app-header">
+  <h1>موتور جستجوی بخشنامه با تشخیص اعتبار</h1>
+  <nav class="tabs" id="tabs">
+    <button type="button" class="tab active" data-view="search">جستجو</button>
+    <button type="button" class="tab" data-view="compare">مقایسه پایه و سامانه کامل</button>
+    <button type="button" class="tab" data-view="eval">نتایج ارزیابی</button>
+  </nav>
+</header>
+
+<main>
+  <!-- ===================== Search view ===================== -->
+  <section id="view-search" class="view active">
+    <form id="search-form" class="panel search-panel" autocomplete="off">
+      <div class="field grow">
+        <label for="q">پرس‌وجو (فارسی)</label>
+        <input id="q" name="q" type="text" placeholder="مثلاً: مرخصی استحقاقی کارکنان" required>
+      </div>
+      <div class="field">
+        <label for="mode">حالت</label>
+        <select id="mode" name="mode">
+          <option value="no_llm" selected>بدون LLM</option>
+          <option value="llm">با LLM</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="method">روش بازیابی</label>
+        <select id="method" name="method">
+          <option value="bm25" selected>BM25</option>
+          <option value="tfidf">TF-IDF</option>
+          <option value="lsa">LSA</option>
+          <option value="embedding">تعبیه (Embedding)</option>
+          <option value="rrf">RRF (ترکیب رتبه‌ها)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="expansion">گسترش گراف</label>
+        <select id="expansion" name="expansion">
+          <option value="bfs" selected>BFS</option>
+          <option value="none">بدون گسترش</option>
+          <option value="one_hop">یک‌گام</option>
+          <option value="dfs">DFS</option>
+          <option value="bidirectional">دوطرفه</option>
+          <option value="best_first">بهترین‌اول</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="as_of">تاریخ مرجع (جلالی)</label>
+        <input id="as_of" name="as_of" type="text" placeholder="۱۴۰۴/۰۹/۳۰" dir="ltr">
+      </div>
+      <button type="submit" class="btn primary">جستجو</button>
+    </form>
+
+    <div class="samples panel">
+      <span class="samples-label">پرس‌وجوهای نمونه:</span>
+      <div id="sample-queries"></div>
+    </div>
+
+    <div id="search-error" class="error hidden"></div>
+    <div id="search-meta" class="meta hidden"></div>
+    <div id="results" class="cards"></div>
+
+    <details class="panel add-doc" id="add-doc">
+      <summary>افزودن بخشنامه جدید (بدون بازآموزی)</summary>
+      <form id="doc-form" autocomplete="off">
+        <div class="form-row">
+          <div class="field grow">
+            <label for="doc-title">عنوان بخشنامه</label>
+            <input id="doc-title" type="text" placeholder="بخشنامه شماره ۱۴۰۴/۶۰۰ درباره ..." required>
+          </div>
+          <div class="field">
+            <label for="doc-date">تاریخ صدور (جلالی)</label>
+            <input id="doc-date" type="text" placeholder="۱۴۰۴/۰۹/۱۵" dir="ltr" required>
+          </div>
+          <div class="field">
+            <label for="doc-id">شناسه (اختیاری)</label>
+            <input id="doc-id" type="text" placeholder="doc_new_00001" dir="ltr">
+          </div>
+        </div>
+        <div id="doc-clauses"></div>
+        <div class="form-actions">
+          <button type="button" class="btn" id="add-clause-row">+ افزودن بند</button>
+          <button type="submit" class="btn primary">ثبت بخشنامه</button>
+        </div>
+      </form>
+      <div id="doc-message" class="hidden"></div>
+    </details>
+  </section>
+
+  <!-- ===================== Compare view ===================== -->
+  <section id="view-compare" class="view">
+    <form id="compare-form" class="panel search-panel" autocomplete="off">
+      <div class="field grow">
+        <label for="cq">پرس‌وجو (فارسی)</label>
+        <input id="cq" type="text" placeholder="مثلاً: وضعیت اعتبار بند ۱ بخشنامه ۱۳۹۹/۱۰۱" required>
+      </div>
+      <div class="field">
+        <label for="cas_of">تاریخ مرجع (جلالی)</label>
+        <input id="cas_of" type="text" placeholder="۱۴۰۴/۰۹/۳۰" dir="ltr">
+      </div>
+      <button type="submit" class="btn primary">مقایسه</button>
+    </form>
+    <div id="compare-error" class="error hidden"></div>
+    <div class="compare-grid">
+      <div class="compare-col">
+        <h2 id="baseline-label">پایه: BM25 + حریصانه</h2>
+        <div id="baseline-results" class="cards"></div>
+      </div>
+      <div class="compare-col">
+        <h2 id="full-label">سامانه کامل</h2>
+        <div id="full-results" class="cards"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Eval view ===================== -->
+  <section id="view-eval" class="view">
+    <div class="panel eval-head">
+      <h2>نتایج آزمایش‌های E1 تا E6</h2>
+      <button type="button" class="btn" id="eval-refresh">بارگذاری مجدد</button>
+    </div>
+    <div id="eval-message" class="meta hidden"></div>
+    <div id="eval-tables"></div>
+    <div id="eval-charts" class="charts"></div>
+    <div id="eval-errors"></div>
+  </section>
+</main>
+
+<!-- ===================== Subgraph modal ===================== -->
+<div id="graph-modal" class="modal hidden">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3>زیرگراف ارجاعات</h3>
+      <button type="button" class="btn close" id="graph-close">بستن ✕</button>
+    </div>
+    <div id="graph-legend" class="legend"></div>
+    <svg id="graph-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+    <p class="hint">گره‌ها را بکشید؛ با چرخ ماوس بزرگ‌نمایی و با کشیدن پس‌زمینه جابه‌جایی کنید.</p>
+  </div>
+</div>
+
+<footer class="app-footer">
+  <span>۱۰۰٪ آفلاین — بدون هیچ منبع خارجی. وضعیت‌ها:</span>
+  <span class="legend">
+    <span class="badge st-valid">معتبر</span>
+    <span class="badge st-repealed">منسوخ</span>
+    <span class="badge st-amended">اصلاح‌شده</span>
+    <span class="badge st-superseded">جایگزین‌شده</span>
+    <span class="badge st-unknown">نامشخص</span>
+  </span>
+</footer>
+
+<script src="graph.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

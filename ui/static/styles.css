@@ -1,0 +1,232 @@
+/* M11: offline RTL Persian UI — local fonts only, zero CDN. */
+:root {
+  --status-valid: #2e7d32;
+  --status-repealed: #c62828;
+  --status-amended: #f9a825;
+  --status-superseded: #757575;
+  --status-unknown: #8e24aa;
+  --bg: #f4f6f8;
+  --card: #ffffff;
+  --text: #1f2430;
+  --muted: #64748b;
+  --accent: #1565c0;
+  --border: #d8dee5;
+  --error-bg: #fdecea;
+  --ok-bg: #e8f5e9;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  /* Local Persian font stack: installed fonts only, no remote font files. */
+  font-family: "Vazirmatn", "Sahel", "IRANSans", "Noto Naskh Arabic", Tahoma, "Segoe UI", sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.app-header {
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 22px 0;
+}
+.app-header h1 { font-size: 20px; margin: 0 0 10px; }
+
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.tab {
+  border: 1px solid var(--border);
+  border-bottom: none;
+  background: var(--bg);
+  padding: 8px 16px;
+  border-radius: 8px 8px 0 0;
+  cursor: pointer;
+  font: inherit;
+  color: var(--muted);
+}
+.tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+main { padding: 18px 22px; max-width: 1200px; margin: 0 auto; }
+.view { display: none; }
+.view.active { display: block; }
+
+.panel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+.search-panel { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+.field { display: flex; flex-direction: column; gap: 4px; min-width: 130px; }
+.field.grow { flex: 1 1 260px; }
+.field label { font-size: 12px; color: var(--muted); }
+input, select, textarea {
+  font: inherit;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: #fff;
+  color: var(--text);
+}
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+.btn {
+  font: inherit;
+  padding: 8px 18px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: #fff;
+  cursor: pointer;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { filter: brightness(0.96); }
+
+.samples { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.samples-label { color: var(--muted); font-size: 13px; }
+#sample-queries { display: flex; gap: 6px; flex-wrap: wrap; }
+.sample {
+  font: inherit;
+  font-size: 13px;
+  border: 1px dashed var(--accent);
+  color: var(--accent);
+  background: #fff;
+  border-radius: 14px;
+  padding: 3px 12px;
+  cursor: pointer;
+}
+
+.error {
+  background: var(--error-bg);
+  color: var(--status-repealed);
+  border: 1px solid var(--status-repealed);
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+}
+.meta { color: var(--muted); font-size: 13px; margin-bottom: 10px; }
+.hidden { display: none !important; }
+
+.cards { display: flex; flex-direction: column; gap: 12px; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-right: 6px solid var(--muted);
+  border-radius: 10px;
+  padding: 12px 16px;
+}
+.card.st-valid { border-right-color: var(--status-valid); }
+.card.st-repealed { border-right-color: var(--status-repealed); }
+.card.st-amended { border-right-color: var(--status-amended); }
+.card.st-superseded { border-right-color: var(--status-superseded); }
+.card.st-unknown { border-right-color: var(--status-unknown); }
+
+.card-head { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.card-title { font-weight: 700; }
+.card-sub { color: var(--muted); font-size: 12.5px; }
+.score { color: var(--muted); font-size: 12px; margin-inline-start: auto; direction: ltr; }
+
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  color: #fff;
+  border-radius: 12px;
+  padding: 1px 12px;
+  white-space: nowrap;
+}
+.badge.st-valid { background: var(--status-valid); }
+.badge.st-repealed { background: var(--status-repealed); }
+.badge.st-amended { background: var(--status-amended); color: #333; }
+.badge.st-superseded { background: var(--status-superseded); }
+.badge.st-unknown { background: var(--status-unknown); }
+
+.card-text { margin: 8px 0 4px; }
+.current-text {
+  background: #fffde7;
+  border: 1px solid var(--status-amended);
+  border-radius: 7px;
+  padding: 6px 10px;
+  margin-top: 6px;
+}
+.current-text .label { font-size: 12px; color: var(--muted); }
+
+details { margin-top: 6px; }
+summary { cursor: pointer; color: var(--accent); font-size: 13.5px; }
+.version-chain, .reasoning { font-size: 13.5px; }
+.version-chain li, .reasoning li { margin-bottom: 4px; }
+.reason-sentence { margin: 6px 0; }
+.citation { color: var(--muted); }
+
+.card-actions { margin-top: 8px; }
+.card-actions .btn { font-size: 13px; padding: 4px 12px; }
+
+.compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.compare-col h2 { font-size: 15px; margin: 4px 0 10px; }
+@media (max-width: 900px) { .compare-grid { grid-template-columns: 1fr; } }
+
+.add-doc summary { font-weight: 700; color: var(--text); font-size: 15px; }
+.form-row { display: flex; gap: 12px; flex-wrap: wrap; margin: 10px 0; }
+.clause-row {
+  display: flex; gap: 8px; align-items: flex-start;
+  border-top: 1px dashed var(--border); padding-top: 8px; margin-top: 8px;
+}
+.clause-row textarea { flex: 1 1 320px; min-height: 52px; resize: vertical; }
+.clause-row .field { min-width: 90px; }
+.form-actions { display: flex; gap: 8px; margin-top: 10px; }
+#doc-message { margin-top: 10px; padding: 8px 12px; border-radius: 7px; }
+#doc-message.ok { background: var(--ok-bg); color: var(--status-valid); }
+#doc-message.err { background: var(--error-bg); color: var(--status-repealed); }
+
+.eval-head { display: flex; justify-content: space-between; align-items: center; }
+.eval-head h2 { margin: 0; font-size: 16px; }
+.eval-table { margin-bottom: 16px; overflow-x: auto; }
+.eval-table h3 { font-size: 14px; margin: 8px 0; }
+.eval-table table { border-collapse: collapse; width: 100%; background: var(--card); font-size: 13px; }
+.eval-table th, .eval-table td { border: 1px solid var(--border); padding: 5px 9px; text-align: right; }
+.eval-table th { background: var(--bg); }
+.charts { display: flex; flex-wrap: wrap; gap: 14px; }
+.chart-box { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px; }
+.chart-box img { max-width: 460px; width: 100%; height: auto; display: block; }
+.chart-box .caption { font-size: 12.5px; color: var(--muted); text-align: center; }
+.error-case { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; margin-bottom: 8px; font-size: 13.5px; }
+
+.modal {
+  position: fixed; inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 50; padding: 20px;
+}
+.modal-box {
+  background: var(--card);
+  border-radius: 12px;
+  width: min(920px, 96vw);
+  max-height: 92vh;
+  overflow: auto;
+  padding: 14px 18px;
+}
+.modal-head { display: flex; justify-content: space-between; align-items: center; }
+.modal-head h3 { margin: 4px 0; }
+#graph-svg { width: 100%; height: 460px; background: #fbfcfe; border: 1px solid var(--border); border-radius: 8px; touch-action: none; }
+.hint { color: var(--muted); font-size: 12px; margin: 6px 0 0; }
+
+.legend { display: inline-flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+#graph-legend { margin: 6px 0; font-size: 12.5px; }
+#graph-legend .edge-key { display: inline-flex; align-items: center; gap: 4px; margin-inline-end: 10px; }
+#graph-legend .edge-line { display: inline-block; width: 22px; height: 3px; border-radius: 2px; }
+
+.app-footer {
+  border-top: 1px solid var(--border);
+  background: var(--card);
+  color: var(--muted);
+  font-size: 12.5px;
+  padding: 10px 22px;
+  display: flex; gap: 10px; flex-wrap: wrap; align-items: center;
+}
+
+/* SVG graph element styles (colors come from local CSS variables). */
+.graph-node circle { stroke: #fff; stroke-width: 2; cursor: grab; }
+.graph-node text { font-size: 11px; fill: var(--text); pointer-events: none; }
+.graph-edge line { stroke-width: 2; }
+.graph-edge text { font-size: 10px; fill: var(--muted); }

@@ -108,16 +108,42 @@ RELATION_LABELS_FA = {
 }
 
 # Retrieval defaults (used by M6, centralized here for reproducibility)
+RETRIEVAL_METHODS = ("tfidf", "bm25", "lsa", "embedding", "rrf")
 BM25_K1 = 1.5
 BM25_B = 0.75
 LSA_COMPONENTS = 64
+LSA_MAX_TERMS = 4096  # vocabulary cap for the dense LSA matrix (memory bound)
 RRF_C = 60
+RRF_FUSION_METHODS = ("tfidf", "bm25")
 EMBEDDING_MODEL_NAME = "intfloat/multilingual-e5-small"
+EMBEDDING_FALLBACK_METHOD = "tfidf"  # graceful offline fallback when weights absent
+
+# M10 validation thresholds (initial defaults; recalibrated by E2 in Phase 5)
+MIN_QUERY_CHARS = 3
+SIMILARITY_THRESHOLDS = {
+    "tfidf": 0.05,
+    "bm25": 1.0,
+    "lsa": 0.05,
+    "embedding": 0.35,
+    "rrf": 0.005,
+}
+
+# M7 graph expansion
+EXPANSION_STRATEGIES = ("none", "one_hop", "bfs", "dfs", "bidirectional", "best_first")
+EXPANSION_SCORE_DECAY = 0.85  # best-first score decay per hop
 
 # Ollama (M4 / M15) — local only, graceful fallback when unavailable
 OLLAMA_BASE_URL = "http://127.0.0.1:11434"
 OLLAMA_MODELS = ("qwen2.5:7b", "gemma3:4b")
 LLM_TEMPERATURE = 0.0
+OLLAMA_HEALTH_TIMEOUT = 2.0  # seconds; short probe so offline fallback is fast
+OLLAMA_REQUEST_TIMEOUT = 120.0
+
+# M4 extraction
+EXTRACTION_MODES = ("regex", "nb", "regex_nb", "llm", "hybrid")
+NB_LAPLACE_ALPHA = 1.0
+NB_MIN_CONFIDENCE = 0.35  # below this, NB abstains (returns "none")
+REGEX_CONFIDENCE = 0.95
 
 # ---------------------------------------------------------------------------
 # Logging

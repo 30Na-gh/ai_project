@@ -1,0 +1,1 @@
+"""M16: thin FastAPI layer (routes + service orchestration over core modules)."""
