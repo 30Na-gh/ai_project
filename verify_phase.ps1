@@ -31,7 +31,14 @@ if (Test-Path "ui") {
 }
 
 Write-Host "`n=== 3. Running pytest ===" -ForegroundColor Cyan
-pytest -v
+if (Test-Path ".venv\Scripts\python.exe") {
+    $PY = ".venv\Scripts\python.exe"
+} elseif (Test-Path ".venv/bin/python") {
+    $PY = ".venv/bin/python"
+} else {
+    $PY = "python"
+}
+& $PY -m pytest -v
 if ($LASTEXITCODE -ne 0) {
     Write-Host "[FAIL] pytest failed!" -ForegroundColor Red
     exit $LASTEXITCODE

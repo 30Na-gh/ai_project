@@ -28,5 +28,12 @@ fi
 
 echo ""
 echo "=== 3. Running pytest ==="
-pytest -v
+if [ -x ".venv/Scripts/python.exe" ]; then
+  PY=".venv/Scripts/python.exe"        # Windows venv via Git Bash
+elif [ -x ".venv/bin/python" ]; then
+  PY=".venv/bin/python"                # Linux / macOS venv
+else
+  PY="$(command -v python3 || command -v python)"
+fi
+"$PY" -m pytest -v
 echo "[PASS] All tests passed!"

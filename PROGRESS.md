@@ -9,7 +9,7 @@
 - [x] Phase 4: Thin FastAPI Layer & Offline RTL Web UI (M16, M11)
 - [x] Phase 5: Evaluation Suite E1–E6, E2E Tests & Final Docs (M12, M13, M14)
 - [x] Phase 6 (Optional): CSP, Genetic Algorithm & A* (M15)
-- [ ] Phase 7: Final Strict QA Audit
+- [x] Phase 7: Final Strict QA Audit
 
 ---
 
@@ -143,5 +143,19 @@
 - Phase 7 NOT started (strict phase isolation respected).
 
 ## Phase 7 QA Audit Log
-- Status: Pending
-- Findings & fixes:
+- Status: COMPLETE (2026-12-06) — full `pytest -v` re-run after fixes: **859 passed, 0 failed, 0 errors**; `verify_phase.sh`: all 3 checks PASS.
+- Audit checklist (SPEC §8 Definition of Done):
+  1. **Forbidden libraries:** regex scan over ALL `.py` files + `requirements.txt` (case-insensitive: networkx/rank_bm25/langchain/llama_index/sklearn/scikit-learn/deap) → **ZERO matches**. `requirements.txt` contains only the 8 allowed pinned packages.
+  2. **UI offline:** scan of `ui/` → only `http://` strings are the SVG XML namespace identifier (`xmlns`/`SVG_NS`, not a network asset); all `src`/`href`/`fetch` targets are relative local paths; zero CDN/remote asset links.
+  3. **Tests:** `pytest -v` → 859 passed, 0 failures, 0 errors (32.95 s first run; 31.86 s re-run after fixes).
+  4. **Eval artifacts:** `eval/results/` verified non-empty: E1–E6 CSVs + 8 PNGs + `summary.csv` + threshold calibration CSV/JSON; `e4_scaling.csv` covers **100 / 1,000 / 10,000** clauses × 5 methods (forward/backward/greedy/csp/astar); `error_analysis.json` = **103 real cases in 16 categories** (≥10 required), seeds 1404/2404/3404.
+  5. **Live API smoke test** (real `uvicorn api.app:app` server, 29 checks, ALL PASS): clean startup; `GET /` and `/docs` 200; `POST /search` valid query → full cards (state/current_text/explanation/reason_edges/score); 7 invalid payloads (empty/short/non-Persian/repeated-char/bad Jalali as_of/bad method/k=0) → HTTP 200 `{results: [], error_fa: Persian}`; `GET /clause/{id}` 200 + unknown id 404 Persian; `GET /graph?ids=` 200 + blank ids 400; `POST /compare` baseline=greedy vs full=forward; `POST /documents` incremental add 200 + invalid date 400 Persian; `GET /eval/results` serves all E1–E6 tables, ≥8 charts, 103 error cases, and chart PNG bytes actually served. Server stopped cleanly afterwards (port freed).
+  6. **Report:** `docs/report_template.md` has a dedicated **Limitations** section (§5, 6 items) and «ورودی شرایط متقاضی» (Applicant Conditions Input) appears STRICTLY under **Future Work** (§6), not implemented anywhere.
+- Gaps found & fixed:
+  1. `docs/report_template.md` §3 E4 was stale vs the Phase 6 re-run: missing CSP/A* rows, old scaling timings (0.96/8.78/530.61 ms), Greedy std 0.0021→0.0019, optimality note omitted CSP → updated to the real current `e4_scaling.csv`/`summary.csv` values (forward 0.75/5.84/439.48, backward 0.64/6.20/61.76, greedy 0.45/4.12/223.25, csp 0.75/7.01/79.61, astar 0.56/5.50/267.0 ms) + honest note that A* collapses to Greedy-level results on this all-confidence-1.0 corpus.
+  2. Report had no **E4T** section despite real `e4_ga_tuning.csv/png` artifacts → added with measured MRR (default 0.7763±0.0419, GA 0.7971±0.0376, HC 0.7947±0.0356; Recall@10 = 1.0) and per-seed detail.
+  3. Report §4 error analysis said **79 cases / 13 categories** (Phase 5 numbers) → corrected to **103 / 16** and added the three astar error categories.
+  4. Report §6 listed M15 (CSP/GA/A*) as Future Work although Phase 6 implemented it → replaced with a real future item (GA tuning of RRF/Embedding weights) + explicit note that M15 is implemented and reported in E4/E4T.
+  5. `verify_phase.sh` / `verify_phase.ps1` step 3 invoked bare `pytest` (not on PATH → script aborted) → both now pick `.venv/Scripts/python.exe` / `.venv/bin/python` / system python (same convention as `run.sh`) and run `python -m pytest -v`.
+- Files modified: `docs/report_template.md`, `verify_phase.sh`, `verify_phase.ps1`, `PROGRESS.md`. No core code, data, tests, or artifacts changed; no test weakened.
+- DoD verdict: **ALL SPEC §8 items satisfied.** Project complete (Phases 1–7).
