@@ -4,11 +4,14 @@
   2404,
   3404
  ],
- "total_cases": 79,
+ "total_cases": 103,
  "categories": {
   "ablation_minus_expansion": 8,
   "ablation_minus_partial_amendment": 8,
   "ablation_minus_temporal": 8,
+  "astar_cascade_miss": 8,
+  "astar_cycle_blindness": 8,
+  "astar_same_date_conflict": 8,
   "e2e_bm25_greedy_state_error": 8,
   "e2e_bm25_only_state_error": 8,
   "extraction_dangling_target": 2,
@@ -318,6 +321,90 @@
   {
    "case_id": "ERR-022",
    "experiment": "E4",
+   "category": "astar_cascade_miss",
+   "dataset": "small",
+   "seed": 1404,
+   "clause_id": "doc_00014_c02",
+   "query_id": null,
+   "gold_state": "repealed",
+   "predicted_state": "valid",
+   "detail": "scenario=S6",
+   "root_cause_en": "A* cheapest-chain rule ignores S6 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S6 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-023",
+   "experiment": "E4",
+   "category": "astar_same_date_conflict",
+   "dataset": "small",
+   "seed": 1404,
+   "clause_id": "doc_00018_c01",
+   "query_id": null,
+   "gold_state": "unknown",
+   "predicted_state": "repealed",
+   "detail": "scenario=S8",
+   "root_cause_en": "A* cheapest-chain rule ignores S8 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S8 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-024",
+   "experiment": "E4",
+   "category": "astar_same_date_conflict",
+   "dataset": "small",
+   "seed": 1404,
+   "clause_id": "doc_00019_c01",
+   "query_id": null,
+   "gold_state": "unknown",
+   "predicted_state": "repealed",
+   "detail": "scenario=S8",
+   "root_cause_en": "A* cheapest-chain rule ignores S8 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S8 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-025",
+   "experiment": "E4",
+   "category": "astar_cycle_blindness",
+   "dataset": "small",
+   "seed": 1404,
+   "clause_id": "doc_00021_c01",
+   "query_id": null,
+   "gold_state": "unknown",
+   "predicted_state": "repealed",
+   "detail": "scenario=S10",
+   "root_cause_en": "A* cheapest-chain rule ignores S10 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S10 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-026",
+   "experiment": "E4",
+   "category": "astar_cycle_blindness",
+   "dataset": "small",
+   "seed": 1404,
+   "clause_id": "doc_00022_c01",
+   "query_id": null,
+   "gold_state": "unknown",
+   "predicted_state": "repealed",
+   "detail": "scenario=S10",
+   "root_cause_en": "A* cheapest-chain rule ignores S10 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S10 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-027",
+   "experiment": "E4",
+   "category": "astar_cycle_blindness",
+   "dataset": "small",
+   "seed": 1404,
+   "clause_id": "doc_00023_c01",
+   "query_id": null,
+   "gold_state": "unknown",
+   "predicted_state": "repealed",
+   "detail": "scenario=S10",
+   "root_cause_en": "A* cheapest-chain rule ignores S10 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S10 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-028",
+   "experiment": "E4",
    "category": "greedy_cascade_miss",
    "dataset": "small",
    "seed": 2404,
@@ -330,7 +417,7 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S6 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-023",
+   "case_id": "ERR-029",
    "experiment": "E4",
    "category": "greedy_same_date_conflict",
    "dataset": "small",
@@ -344,7 +431,7 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S8 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-024",
+   "case_id": "ERR-030",
    "experiment": "E4",
    "category": "greedy_cycle_blindness",
    "dataset": "small",
@@ -358,7 +445,49 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S10 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-025",
+   "case_id": "ERR-031",
+   "experiment": "E4",
+   "category": "astar_cascade_miss",
+   "dataset": "small",
+   "seed": 2404,
+   "clause_id": "doc_00013_c02",
+   "query_id": null,
+   "gold_state": "repealed",
+   "predicted_state": "valid",
+   "detail": "scenario=S6",
+   "root_cause_en": "A* cheapest-chain rule ignores S6 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S6 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-032",
+   "experiment": "E4",
+   "category": "astar_same_date_conflict",
+   "dataset": "small",
+   "seed": 2404,
+   "clause_id": "doc_00017_c01",
+   "query_id": null,
+   "gold_state": "unknown",
+   "predicted_state": "repealed",
+   "detail": "scenario=S8",
+   "root_cause_en": "A* cheapest-chain rule ignores S8 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S8 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-033",
+   "experiment": "E4",
+   "category": "astar_cycle_blindness",
+   "dataset": "small",
+   "seed": 2404,
+   "clause_id": "doc_00020_c01",
+   "query_id": null,
+   "gold_state": "unknown",
+   "predicted_state": "repealed",
+   "detail": "scenario=S10",
+   "root_cause_en": "A* cheapest-chain rule ignores S10 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S10 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-034",
    "experiment": "E4",
    "category": "greedy_cascade_miss",
    "dataset": "medium",
@@ -372,7 +501,7 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S6 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-026",
+   "case_id": "ERR-035",
    "experiment": "E4",
    "category": "greedy_cascade_miss",
    "dataset": "medium",
@@ -386,7 +515,7 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S6 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-027",
+   "case_id": "ERR-036",
    "experiment": "E4",
    "category": "greedy_cascade_miss",
    "dataset": "medium",
@@ -400,7 +529,7 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S6 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-028",
+   "case_id": "ERR-037",
    "experiment": "E4",
    "category": "greedy_cascade_miss",
    "dataset": "medium",
@@ -414,7 +543,7 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S6 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-029",
+   "case_id": "ERR-038",
    "experiment": "E4",
    "category": "greedy_same_date_conflict",
    "dataset": "medium",
@@ -428,7 +557,7 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S8 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-030",
+   "case_id": "ERR-039",
    "experiment": "E4",
    "category": "greedy_same_date_conflict",
    "dataset": "medium",
@@ -442,7 +571,7 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S8 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-031",
+   "case_id": "ERR-040",
    "experiment": "E4",
    "category": "greedy_same_date_conflict",
    "dataset": "medium",
@@ -456,7 +585,7 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S8 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-032",
+   "case_id": "ERR-041",
    "experiment": "E4",
    "category": "greedy_same_date_conflict",
    "dataset": "medium",
@@ -470,7 +599,7 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S8 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-033",
+   "case_id": "ERR-042",
    "experiment": "E4",
    "category": "greedy_same_date_conflict",
    "dataset": "medium",
@@ -484,7 +613,7 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S8 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-034",
+   "case_id": "ERR-043",
    "experiment": "E4",
    "category": "greedy_cycle_blindness",
    "dataset": "medium",
@@ -498,7 +627,7 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S10 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-035",
+   "case_id": "ERR-044",
    "experiment": "E4",
    "category": "greedy_cycle_blindness",
    "dataset": "medium",
@@ -512,7 +641,7 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S10 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-036",
+   "case_id": "ERR-045",
    "experiment": "E4",
    "category": "greedy_cycle_blindness",
    "dataset": "medium",
@@ -526,7 +655,7 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S10 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-037",
+   "case_id": "ERR-046",
    "experiment": "E4",
    "category": "greedy_cycle_blindness",
    "dataset": "medium",
@@ -540,7 +669,189 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S10 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-038",
+   "case_id": "ERR-047",
+   "experiment": "E4",
+   "category": "astar_cascade_miss",
+   "dataset": "medium",
+   "seed": 1404,
+   "clause_id": "doc_00099_c02",
+   "query_id": null,
+   "gold_state": "repealed",
+   "predicted_state": "valid",
+   "detail": "scenario=S6",
+   "root_cause_en": "A* cheapest-chain rule ignores S6 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S6 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-048",
+   "experiment": "E4",
+   "category": "astar_cascade_miss",
+   "dataset": "medium",
+   "seed": 1404,
+   "clause_id": "doc_00101_c02",
+   "query_id": null,
+   "gold_state": "repealed",
+   "predicted_state": "valid",
+   "detail": "scenario=S6",
+   "root_cause_en": "A* cheapest-chain rule ignores S6 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S6 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-049",
+   "experiment": "E4",
+   "category": "astar_cascade_miss",
+   "dataset": "medium",
+   "seed": 1404,
+   "clause_id": "doc_00103_c02",
+   "query_id": null,
+   "gold_state": "repealed",
+   "predicted_state": "valid",
+   "detail": "scenario=S6",
+   "root_cause_en": "A* cheapest-chain rule ignores S6 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S6 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-050",
+   "experiment": "E4",
+   "category": "astar_cascade_miss",
+   "dataset": "medium",
+   "seed": 1404,
+   "clause_id": "doc_00109_c02",
+   "query_id": null,
+   "gold_state": "repealed",
+   "predicted_state": "valid",
+   "detail": "scenario=S6",
+   "root_cause_en": "A* cheapest-chain rule ignores S6 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S6 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-051",
+   "experiment": "E4",
+   "category": "astar_same_date_conflict",
+   "dataset": "medium",
+   "seed": 1404,
+   "clause_id": "doc_00131_c01",
+   "query_id": null,
+   "gold_state": "unknown",
+   "predicted_state": "repealed",
+   "detail": "scenario=S8",
+   "root_cause_en": "A* cheapest-chain rule ignores S8 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S8 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-052",
+   "experiment": "E4",
+   "category": "astar_same_date_conflict",
+   "dataset": "medium",
+   "seed": 1404,
+   "clause_id": "doc_00132_c01",
+   "query_id": null,
+   "gold_state": "unknown",
+   "predicted_state": "repealed",
+   "detail": "scenario=S8",
+   "root_cause_en": "A* cheapest-chain rule ignores S8 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S8 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-053",
+   "experiment": "E4",
+   "category": "astar_same_date_conflict",
+   "dataset": "medium",
+   "seed": 1404,
+   "clause_id": "doc_00133_c01",
+   "query_id": null,
+   "gold_state": "unknown",
+   "predicted_state": "repealed",
+   "detail": "scenario=S8",
+   "root_cause_en": "A* cheapest-chain rule ignores S8 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S8 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-054",
+   "experiment": "E4",
+   "category": "astar_same_date_conflict",
+   "dataset": "medium",
+   "seed": 1404,
+   "clause_id": "doc_00134_c01",
+   "query_id": null,
+   "gold_state": "unknown",
+   "predicted_state": "repealed",
+   "detail": "scenario=S8",
+   "root_cause_en": "A* cheapest-chain rule ignores S8 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S8 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-055",
+   "experiment": "E4",
+   "category": "astar_same_date_conflict",
+   "dataset": "medium",
+   "seed": 1404,
+   "clause_id": "doc_00135_c01",
+   "query_id": null,
+   "gold_state": "unknown",
+   "predicted_state": "repealed",
+   "detail": "scenario=S8",
+   "root_cause_en": "A* cheapest-chain rule ignores S8 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S8 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-056",
+   "experiment": "E4",
+   "category": "astar_cycle_blindness",
+   "dataset": "medium",
+   "seed": 1404,
+   "clause_id": "doc_00155_c01",
+   "query_id": null,
+   "gold_state": "unknown",
+   "predicted_state": "repealed",
+   "detail": "scenario=S10",
+   "root_cause_en": "A* cheapest-chain rule ignores S10 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S10 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-057",
+   "experiment": "E4",
+   "category": "astar_cycle_blindness",
+   "dataset": "medium",
+   "seed": 1404,
+   "clause_id": "doc_00156_c01",
+   "query_id": null,
+   "gold_state": "unknown",
+   "predicted_state": "repealed",
+   "detail": "scenario=S10",
+   "root_cause_en": "A* cheapest-chain rule ignores S10 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S10 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-058",
+   "experiment": "E4",
+   "category": "astar_cycle_blindness",
+   "dataset": "medium",
+   "seed": 1404,
+   "clause_id": "doc_00157_c01",
+   "query_id": null,
+   "gold_state": "unknown",
+   "predicted_state": "repealed",
+   "detail": "scenario=S10",
+   "root_cause_en": "A* cheapest-chain rule ignores S10 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S10 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-059",
+   "experiment": "E4",
+   "category": "astar_cycle_blindness",
+   "dataset": "medium",
+   "seed": 1404,
+   "clause_id": "doc_00158_c01",
+   "query_id": null,
+   "gold_state": "unknown",
+   "predicted_state": "repealed",
+   "detail": "scenario=S10",
+   "root_cause_en": "A* cheapest-chain rule ignores S10 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S10 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-060",
    "experiment": "E4",
    "category": "greedy_cascade_miss",
    "dataset": "large",
@@ -554,7 +865,7 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S6 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-039",
+   "case_id": "ERR-061",
    "experiment": "E4",
    "category": "greedy_cascade_miss",
    "dataset": "large",
@@ -568,7 +879,35 @@
    "root_cause_fa": "روش حریصانه (جدیدترین تاریخ) معناشناسی S6 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
   },
   {
-   "case_id": "ERR-040",
+   "case_id": "ERR-062",
+   "experiment": "E4",
+   "category": "astar_cascade_miss",
+   "dataset": "large",
+   "seed": 1404,
+   "clause_id": "doc_00493_c02",
+   "query_id": null,
+   "gold_state": "repealed",
+   "predicted_state": "valid",
+   "detail": "scenario=S6",
+   "root_cause_en": "A* cheapest-chain rule ignores S6 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S6 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-063",
+   "experiment": "E4",
+   "category": "astar_cascade_miss",
+   "dataset": "large",
+   "seed": 1404,
+   "clause_id": "doc_00497_c02",
+   "query_id": null,
+   "gold_state": "repealed",
+   "predicted_state": "valid",
+   "detail": "scenario=S6",
+   "root_cause_en": "A* cheapest-chain rule ignores S6 semantics",
+   "root_cause_fa": "روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی S6 را در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره."
+  },
+  {
+   "case_id": "ERR-064",
    "experiment": "E5",
    "category": "e2e_bm25_only_state_error",
    "dataset": "small",
@@ -582,7 +921,7 @@
    "root_cause_fa": "خط لوله bm25_only وضعیت اعتبار را اشتباه نشان داد."
   },
   {
-   "case_id": "ERR-041",
+   "case_id": "ERR-065",
    "experiment": "E5",
    "category": "e2e_bm25_only_state_error",
    "dataset": "small",
@@ -596,7 +935,7 @@
    "root_cause_fa": "خط لوله bm25_only وضعیت اعتبار را اشتباه نشان داد."
   },
   {
-   "case_id": "ERR-042",
+   "case_id": "ERR-066",
    "experiment": "E5",
    "category": "e2e_bm25_greedy_state_error",
    "dataset": "small",
@@ -610,7 +949,7 @@
    "root_cause_fa": "خط لوله bm25_greedy وضعیت اعتبار را اشتباه نشان داد."
   },
   {
-   "case_id": "ERR-043",
+   "case_id": "ERR-067",
    "experiment": "E5",
    "category": "e2e_bm25_greedy_state_error",
    "dataset": "small",
@@ -624,7 +963,7 @@
    "root_cause_fa": "خط لوله bm25_greedy وضعیت اعتبار را اشتباه نشان داد."
   },
   {
-   "case_id": "ERR-044",
+   "case_id": "ERR-068",
    "experiment": "E5",
    "category": "e2e_bm25_only_state_error",
    "dataset": "small",
@@ -638,7 +977,7 @@
    "root_cause_fa": "خط لوله bm25_only وضعیت اعتبار را اشتباه نشان داد."
   },
   {
-   "case_id": "ERR-045",
+   "case_id": "ERR-069",
    "experiment": "E5",
    "category": "e2e_bm25_only_state_error",
    "dataset": "small",
@@ -652,7 +991,7 @@
    "root_cause_fa": "خط لوله bm25_only وضعیت اعتبار را اشتباه نشان داد."
   },
   {
-   "case_id": "ERR-046",
+   "case_id": "ERR-070",
    "experiment": "E5",
    "category": "e2e_bm25_only_state_error",
    "dataset": "small",
@@ -666,7 +1005,7 @@
    "root_cause_fa": "خط لوله bm25_only وضعیت اعتبار را اشتباه نشان داد."
   },
   {
-   "case_id": "ERR-047",
+   "case_id": "ERR-071",
    "experiment": "E5",
    "category": "e2e_bm25_only_state_error",
    "dataset": "small",
@@ -680,7 +1019,7 @@
    "root_cause_fa": "خط لوله bm25_only وضعیت اعتبار را اشتباه نشان داد."
   },
   {
-   "case_id": "ERR-048",
+   "case_id": "ERR-072",
    "experiment": "E5",
    "category": "e2e_bm25_greedy_state_error",
    "dataset": "small",
@@ -694,7 +1033,7 @@
    "root_cause_fa": "خط لوله bm25_greedy وضعیت اعتبار را اشتباه نشان داد."
   },
   {
-   "case_id": "ERR-049",
+   "case_id": "ERR-073",
    "experiment": "E5",
    "category": "e2e_bm25_greedy_state_error",
    "dataset": "small",
@@ -708,7 +1047,7 @@
    "root_cause_fa": "خط لوله bm25_greedy وضعیت اعتبار را اشتباه نشان داد."
   },
   {
-   "case_id": "ERR-050",
+   "case_id": "ERR-074",
    "experiment": "E5",
    "category": "e2e_bm25_greedy_state_error",
    "dataset": "small",
@@ -722,7 +1061,7 @@
    "root_cause_fa": "خط لوله bm25_greedy وضعیت اعتبار را اشتباه نشان داد."
   },
   {
-   "case_id": "ERR-051",
+   "case_id": "ERR-075",
    "experiment": "E5",
    "category": "e2e_bm25_greedy_state_error",
    "dataset": "small",
@@ -736,7 +1075,7 @@
    "root_cause_fa": "خط لوله bm25_greedy وضعیت اعتبار را اشتباه نشان داد."
   },
   {
-   "case_id": "ERR-052",
+   "case_id": "ERR-076",
    "experiment": "E5",
    "category": "e2e_bm25_only_state_error",
    "dataset": "small",
@@ -750,7 +1089,7 @@
    "root_cause_fa": "خط لوله bm25_only وضعیت اعتبار را اشتباه نشان داد."
   },
   {
-   "case_id": "ERR-053",
+   "case_id": "ERR-077",
    "experiment": "E5",
    "category": "e2e_bm25_only_state_error",
    "dataset": "small",
@@ -764,7 +1103,7 @@
    "root_cause_fa": "خط لوله bm25_only وضعیت اعتبار را اشتباه نشان داد."
   },
   {
-   "case_id": "ERR-054",
+   "case_id": "ERR-078",
    "experiment": "E5",
    "category": "e2e_bm25_greedy_state_error",
    "dataset": "small",
@@ -778,7 +1117,7 @@
    "root_cause_fa": "خط لوله bm25_greedy وضعیت اعتبار را اشتباه نشان داد."
   },
   {
-   "case_id": "ERR-055",
+   "case_id": "ERR-079",
    "experiment": "E5",
    "category": "e2e_bm25_greedy_state_error",
    "dataset": "small",
@@ -792,7 +1131,7 @@
    "root_cause_fa": "خط لوله bm25_greedy وضعیت اعتبار را اشتباه نشان داد."
   },
   {
-   "case_id": "ERR-056",
+   "case_id": "ERR-080",
    "experiment": "E6",
    "category": "ablation_minus_expansion",
    "dataset": "small",
@@ -806,7 +1145,7 @@
    "root_cause_fa": "بدون بستار معکوس، سند لغوکننده در زیرگراف استنتاج حاضر نیست و بند منسوخ «معتبر» نمایش داده می‌شود."
   },
   {
-   "case_id": "ERR-057",
+   "case_id": "ERR-081",
    "experiment": "E6",
    "category": "ablation_minus_expansion",
    "dataset": "small",
@@ -820,7 +1159,7 @@
    "root_cause_fa": "بدون بستار معکوس، سند لغوکننده در زیرگراف استنتاج حاضر نیست و بند منسوخ «معتبر» نمایش داده می‌شود."
   },
   {
-   "case_id": "ERR-058",
+   "case_id": "ERR-082",
    "experiment": "E6",
    "category": "ablation_minus_expansion",
    "dataset": "small",
@@ -834,7 +1173,7 @@
    "root_cause_fa": "بدون بستار معکوس، سند لغوکننده در زیرگراف استنتاج حاضر نیست و بند منسوخ «معتبر» نمایش داده می‌شود."
   },
   {
-   "case_id": "ERR-059",
+   "case_id": "ERR-083",
    "experiment": "E6",
    "category": "ablation_minus_expansion",
    "dataset": "small",
@@ -848,7 +1187,7 @@
    "root_cause_fa": "بدون بستار معکوس، سند لغوکننده در زیرگراف استنتاج حاضر نیست و بند منسوخ «معتبر» نمایش داده می‌شود."
   },
   {
-   "case_id": "ERR-060",
+   "case_id": "ERR-084",
    "experiment": "E6",
    "category": "ablation_minus_expansion",
    "dataset": "small",
@@ -862,7 +1201,7 @@
    "root_cause_fa": "بدون بستار معکوس، سند لغوکننده در زیرگراف استنتاج حاضر نیست و بند منسوخ «معتبر» نمایش داده می‌شود."
   },
   {
-   "case_id": "ERR-061",
+   "case_id": "ERR-085",
    "experiment": "E6",
    "category": "ablation_minus_expansion",
    "dataset": "small",
@@ -876,7 +1215,7 @@
    "root_cause_fa": "بدون بستار معکوس، سند لغوکننده در زیرگراف استنتاج حاضر نیست و بند منسوخ «معتبر» نمایش داده می‌شود."
   },
   {
-   "case_id": "ERR-062",
+   "case_id": "ERR-086",
    "experiment": "E6",
    "category": "ablation_minus_expansion",
    "dataset": "small",
@@ -890,7 +1229,7 @@
    "root_cause_fa": "بدون بستار معکوس، سند لغوکننده در زیرگراف استنتاج حاضر نیست و بند منسوخ «معتبر» نمایش داده می‌شود."
   },
   {
-   "case_id": "ERR-063",
+   "case_id": "ERR-087",
    "experiment": "E6",
    "category": "ablation_minus_expansion",
    "dataset": "small",
@@ -904,7 +1243,7 @@
    "root_cause_fa": "بدون بستار معکوس، سند لغوکننده در زیرگراف استنتاج حاضر نیست و بند منسوخ «معتبر» نمایش داده می‌شود."
   },
   {
-   "case_id": "ERR-064",
+   "case_id": "ERR-088",
    "experiment": "E6",
    "category": "ablation_minus_temporal",
    "dataset": "small",
@@ -918,7 +1257,7 @@
    "root_cause_fa": "درهم‌ریختن تاریخ‌های اجرا، ترتیب زمانی رخدادها و صافی as_of را از بین می‌برد."
   },
   {
-   "case_id": "ERR-065",
+   "case_id": "ERR-089",
    "experiment": "E6",
    "category": "ablation_minus_temporal",
    "dataset": "small",
@@ -932,7 +1271,7 @@
    "root_cause_fa": "درهم‌ریختن تاریخ‌های اجرا، ترتیب زمانی رخدادها و صافی as_of را از بین می‌برد."
   },
   {
-   "case_id": "ERR-066",
+   "case_id": "ERR-090",
    "experiment": "E6",
    "category": "ablation_minus_temporal",
    "dataset": "small",
@@ -946,7 +1285,7 @@
    "root_cause_fa": "درهم‌ریختن تاریخ‌های اجرا، ترتیب زمانی رخدادها و صافی as_of را از بین می‌برد."
   },
   {
-   "case_id": "ERR-067",
+   "case_id": "ERR-091",
    "experiment": "E6",
    "category": "ablation_minus_temporal",
    "dataset": "small",
@@ -960,7 +1299,7 @@
    "root_cause_fa": "درهم‌ریختن تاریخ‌های اجرا، ترتیب زمانی رخدادها و صافی as_of را از بین می‌برد."
   },
   {
-   "case_id": "ERR-068",
+   "case_id": "ERR-092",
    "experiment": "E6",
    "category": "ablation_minus_temporal",
    "dataset": "small",
@@ -974,7 +1313,7 @@
    "root_cause_fa": "درهم‌ریختن تاریخ‌های اجرا، ترتیب زمانی رخدادها و صافی as_of را از بین می‌برد."
   },
   {
-   "case_id": "ERR-069",
+   "case_id": "ERR-093",
    "experiment": "E6",
    "category": "ablation_minus_temporal",
    "dataset": "small",
@@ -988,7 +1327,7 @@
    "root_cause_fa": "درهم‌ریختن تاریخ‌های اجرا، ترتیب زمانی رخدادها و صافی as_of را از بین می‌برد."
   },
   {
-   "case_id": "ERR-070",
+   "case_id": "ERR-094",
    "experiment": "E6",
    "category": "ablation_minus_temporal",
    "dataset": "small",
@@ -1002,7 +1341,7 @@
    "root_cause_fa": "درهم‌ریختن تاریخ‌های اجرا، ترتیب زمانی رخدادها و صافی as_of را از بین می‌برد."
   },
   {
-   "case_id": "ERR-071",
+   "case_id": "ERR-095",
    "experiment": "E6",
    "category": "ablation_minus_temporal",
    "dataset": "small",
@@ -1016,7 +1355,7 @@
    "root_cause_fa": "درهم‌ریختن تاریخ‌های اجرا، ترتیب زمانی رخدادها و صافی as_of را از بین می‌برد."
   },
   {
-   "case_id": "ERR-072",
+   "case_id": "ERR-096",
    "experiment": "E6",
    "category": "ablation_minus_partial_amendment",
    "dataset": "small",
@@ -1030,7 +1369,7 @@
    "root_cause_fa": "با نادیده‌گرفتن اصلاح‌های جزئی، وضعیت و متن جاری بند اصلاح‌شده از دست می‌رود."
   },
   {
-   "case_id": "ERR-073",
+   "case_id": "ERR-097",
    "experiment": "E6",
    "category": "ablation_minus_partial_amendment",
    "dataset": "small",
@@ -1044,7 +1383,7 @@
    "root_cause_fa": "با نادیده‌گرفتن اصلاح‌های جزئی، وضعیت و متن جاری بند اصلاح‌شده از دست می‌رود."
   },
   {
-   "case_id": "ERR-074",
+   "case_id": "ERR-098",
    "experiment": "E6",
    "category": "ablation_minus_partial_amendment",
    "dataset": "small",
@@ -1058,7 +1397,7 @@
    "root_cause_fa": "با نادیده‌گرفتن اصلاح‌های جزئی، وضعیت و متن جاری بند اصلاح‌شده از دست می‌رود."
   },
   {
-   "case_id": "ERR-075",
+   "case_id": "ERR-099",
    "experiment": "E6",
    "category": "ablation_minus_partial_amendment",
    "dataset": "small",
@@ -1072,7 +1411,7 @@
    "root_cause_fa": "با نادیده‌گرفتن اصلاح‌های جزئی، وضعیت و متن جاری بند اصلاح‌شده از دست می‌رود."
   },
   {
-   "case_id": "ERR-076",
+   "case_id": "ERR-100",
    "experiment": "E6",
    "category": "ablation_minus_partial_amendment",
    "dataset": "small",
@@ -1086,7 +1425,7 @@
    "root_cause_fa": "با نادیده‌گرفتن اصلاح‌های جزئی، وضعیت و متن جاری بند اصلاح‌شده از دست می‌رود."
   },
   {
-   "case_id": "ERR-077",
+   "case_id": "ERR-101",
    "experiment": "E6",
    "category": "ablation_minus_partial_amendment",
    "dataset": "small",
@@ -1100,7 +1439,7 @@
    "root_cause_fa": "با نادیده‌گرفتن اصلاح‌های جزئی، وضعیت و متن جاری بند اصلاح‌شده از دست می‌رود."
   },
   {
-   "case_id": "ERR-078",
+   "case_id": "ERR-102",
    "experiment": "E6",
    "category": "ablation_minus_partial_amendment",
    "dataset": "small",
@@ -1114,7 +1453,7 @@
    "root_cause_fa": "با نادیده‌گرفتن اصلاح‌های جزئی، وضعیت و متن جاری بند اصلاح‌شده از دست می‌رود."
   },
   {
-   "case_id": "ERR-079",
+   "case_id": "ERR-103",
    "experiment": "E6",
    "category": "ablation_minus_partial_amendment",
    "dataset": "small",

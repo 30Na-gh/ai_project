@@ -4,7 +4,8 @@ Executes the actual hand-written core modules (no fabricated numbers):
   E1  Relation extraction: Regex / Naive Bayes / Regex+NB / LLM (cached/available)
   E2  Retrieval: TF-IDF / BM25 / LSA / Embedding / RRF + M10 threshold calibration
   E3  Graph expansion: none / one_hop / BFS / DFS / bidirectional / Best-First
-  E4  Status inference: Forward / Backward / Greedy + scaling (100/1k/10k)
+  E4  Status inference: Forward / Backward / Greedy / CSP / A* + scaling
+  E4T BM25 weight tuning (M15): Genetic Algorithm vs Hill Climbing vs default
   E5  End-to-end: BM25 only / BM25+Greedy / Full System (no-LLM)
   E6  With-LLM vs Without-LLM + ablation (expansion / temporal / partial amend)
 
@@ -42,6 +43,7 @@ from extract.regex_extractor import ReferenceRegistry
 from graph.expander import Expander
 from graph.ref_graph import STATE_CHANGING, Graph
 from inference.engine import infer
+from inference.optional.genetic import tune_bm25_ga, tune_bm25_hill_climb
 from retrieval.index import RetrievalIndex
 from schema import Edge, Status, jalali_le
 
@@ -418,6 +420,10 @@ def run_e3(seeds: tuple[int, ...], collector: ErrorCollector) -> list[dict]:
 # ---------------------------------------------------------------------------
 # E4: status inference + scaling + optimality assertion
 # ---------------------------------------------------------------------------
+E4_METHODS = ("forward", "backward", "greedy", "csp", "astar")
+E4_OPTIMAL_METHODS = ("forward", "backward", "csp")
+
+
 def run_e4(seeds: tuple[int, ...], collector: ErrorCollector,
            entries: list[tuple[str, int]] | None = None) -> list[dict]:
     rows: list[dict] = []
@@ -430,13 +436,13 @@ def run_e4(seeds: tuple[int, ...], collector: ErrorCollector,
         gold = data["gold"]
         clause_ids = sorted(graph.clauses)
         y_true = [gold[cid]["state"] for cid in clause_ids]
-        for method in ("forward", "backward", "greedy"):
+        for method in E4_METHODS:
             started = time.perf_counter()
             statuses = infer(graph, method, as_of=AS_OF)
             runtime_ms = (time.perf_counter() - started) * 1000.0
             y_pred = [statuses[cid].state for cid in clause_ids]
             f1 = M.macro_f1(y_true, y_pred)
-            if method in ("forward", "backward") and f1 != 1.0:
+            if method in E4_OPTIMAL_METHODS and f1 != 1.0:
                 raise RuntimeError(
                     f"بهینگی نقض شد: روش {method} روی {name} (seed={seed}) "
                     f"به F1=1.0 نرسید (F1={f1:.4f}).")
@@ -451,26 +457,91 @@ def run_e4(seeds: tuple[int, ...], collector: ErrorCollector,
                     M.repealed_as_valid_rate(gold_states, pred_states), 4),
                 "runtime_ms": round(runtime_ms, 2),
             })
-            if method == "greedy":
+            if method in ("greedy", "astar"):
                 for cid, true_state in zip(clause_ids, y_true):
                     pred_state = statuses[cid].state
                     if pred_state == true_state:
                         continue
                     tag = gold[cid].get("scenario_tag") or "none"
-                    category = {
-                        "S8": "greedy_same_date_conflict",
-                        "S10": "greedy_cycle_blindness",
-                        "S6": "greedy_cascade_miss",
-                        "S5": "greedy_amendment_chain_error",
-                    }.get(tag, "greedy_other_state_error")
+                    suffix = {
+                        "S8": "same_date_conflict",
+                        "S10": "cycle_blindness",
+                        "S6": "cascade_miss",
+                        "S5": "amendment_chain_error",
+                    }.get(tag, "other_state_error")
+                    cause_en = {
+                        "greedy": f"Greedy newest-date-wins ignores {tag or 'global'} semantics",
+                        "astar": f"A* cheapest-chain rule ignores {tag or 'global'} semantics",
+                    }[method]
+                    cause_fa = {
+                        "greedy":
+                            f"روش حریصانه (جدیدترین تاریخ) معناشناسی {tag or 'کلی'} را "
+                            "در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره.",
+                        "astar":
+                            f"روش A* (ارزان‌ترین زنجیره ارجاع) معناشناسی {tag or 'کلی'} را "
+                            "در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره.",
+                    }[method]
                     collector.add(
-                        "E4", category, name, seed,
-                        f"Greedy newest-date-wins ignores {tag or 'global'} semantics",
-                        f"روش حریصانه (جدیدترین تاریخ) معناشناسی {tag or 'کلی'} را "
-                        "در نظر نمی‌گیرد: بدون تشخیص حلقه/تعارض/آبشار تبصره.",
+                        "E4", f"{method}_{suffix}", name, seed,
+                        cause_en, cause_fa,
                         clause_id=cid, gold_state=true_state,
                         predicted_state=pred_state, detail=f"scenario={tag}")
     return rows
+
+
+# ---------------------------------------------------------------------------
+# E4T (M15): BM25 weight tuning — Genetic Algorithm vs Hill Climbing vs default
+# ---------------------------------------------------------------------------
+def run_e4_tuning(seeds: tuple[int, ...], collector: ErrorCollector) -> list[dict]:
+    rows: list[dict] = []
+    for seed in seeds:
+        data = get_data("small", seed)
+        index = RetrievalIndex(data["clauses"])
+        queries = data["queries"]
+        default_mrr, default_recall = _query_metrics_default(index, queries)
+        rows.append({
+            "experiment": "E4T", "dataset": "small", "seed": seed,
+            "method": "default",
+            "k1": round(config.BM25_K1, 4), "b": round(config.BM25_B, 4),
+            "mrr": round(default_mrr, 4),
+            "recall_at_10": round(default_recall, 4),
+            "baseline_mrr": round(default_mrr, 4),
+            "baseline_recall_at_10": round(default_recall, 4),
+            "evaluations": 0, "runtime_ms": 0.0,
+        })
+        for tuner, method in ((tune_bm25_ga, "ga"),
+                              (tune_bm25_hill_climb, "hill_climb")):
+            result = tuner(index, queries, seed=seed)
+            rows.append({
+                "experiment": "E4T", "dataset": "small", "seed": seed,
+                "method": method,
+                "k1": result["k1"], "b": result["b"],
+                "mrr": result["mrr"],
+                "recall_at_10": result["recall_at_10"],
+                "baseline_mrr": result["baseline_mrr"],
+                "baseline_recall_at_10": result["baseline_recall_at_10"],
+                "evaluations": result["evaluations"],
+                "runtime_ms": result["runtime_ms"],
+            })
+            if result["mrr"] < result["baseline_mrr"]:
+                collector.add(
+                    "E4T", f"tuning_{method}_regression", "small", seed,
+                    f"{method} tuning scored below default BM25 parameters",
+                    f"تنظیم {method} امتیازی کمتر از پارامترهای پیش‌فرض BM25 گرفت.",
+                    detail=f"mrr={result['mrr']} baseline={result['baseline_mrr']}")
+    return rows
+
+
+def _query_metrics_default(index: RetrievalIndex, queries: list[dict]) -> tuple[float, float]:
+    mrr_total, recall_total = 0.0, 0.0
+    for q in queries:
+        hits = index.search(q["text"], K, "bm25")
+        relevant = set(q["relevant_clause_ids"])
+        ranked = [cid for cid, _ in hits]
+        mrr_total += M.mrr(ranked, relevant)
+        recall_total += M.recall_at_k(ranked, relevant, K)
+    n = len(queries) or 1
+    return mrr_total / n, recall_total / n
 
 
 # ---------------------------------------------------------------------------
@@ -732,9 +803,9 @@ def run_e6(seeds: tuple[int, ...], collector: ErrorCollector) -> list[dict]:
 # Aggregation, charts, error analysis
 # ---------------------------------------------------------------------------
 METHOD_COLUMN = {"E1": "method", "E2": "method", "E3": "strategy",
-                 "E4": "method", "E5": "config", "E6": "config"}
+                 "E4": "method", "E4T": "method", "E5": "config", "E6": "config"}
 SKIP_METRICS = {"seed", "n_clauses", "available", "fallback_used",
-                "llm_offline", "cache_coverage"}
+                "llm_offline", "cache_coverage", "k1", "b", "evaluations"}
 
 
 def summarize(all_rows: dict[str, list[dict]]) -> list[dict]:
@@ -817,7 +888,8 @@ def make_charts(results_dir: Path, all_rows: dict[str, list[dict]]) -> None:
     scaling = [r for r in e4 if r["seed"] == config.SEED]
     fig, ax = plt.subplots(figsize=(8, 5))
     for method, color in (("forward", "tab:green"), ("backward", "tab:blue"),
-                          ("greedy", "tab:red")):
+                          ("greedy", "tab:red"), ("csp", "tab:purple"),
+                          ("astar", "tab:orange")):
         points = sorted((r["n_clauses"], r["runtime_ms"]) for r in scaling
                         if r["method"] == method)
         ax.plot([p[0] for p in points], [p[1] for p in points], "o-",
@@ -835,13 +907,23 @@ def make_charts(results_dir: Path, all_rows: dict[str, list[dict]]) -> None:
 
     datasets = ["small", "medium", "large"]
     series = {}
-    for method in ("forward", "backward", "greedy"):
+    for method in E4_METHODS:
         series[method] = [M.mean_std([float(r["macro_f1"]) for r in e4
                                       if r["method"] == method
                                       and r["dataset"] == d])[0]
                           for d in datasets]
     grouped_bars(results_dir / "e4_status_f1.png",
                  "E4: Status Macro-F1 vs Gold", datasets, series, "Macro-F1")
+
+    e4t = all_rows["E4T"]
+    tuning_methods = ["default", "ga", "hill_climb"]
+    series, errors = {}, {}
+    for metric, label in (("mrr", "MRR"), ("recall_at_10", "Recall@10")):
+        values, err = _series(e4t, "method", metric, tuning_methods)
+        series[label], errors[label] = values, err
+    grouped_bars(results_dir / "e4_ga_tuning.png",
+                 "E4T (M15): BM25 Tuning — GA vs Hill Climbing (small)",
+                 tuning_methods, series, "score", errors)
 
     e5 = all_rows["E5"]
     configs = ["bm25_only", "bm25_greedy", "full_no_llm"]
@@ -946,6 +1028,10 @@ def run_all(results_dir: Path | str = config.EVAL_RESULTS_DIR,
                 "runtime_ms": r["runtime_ms"]}
                for r in all_rows["E4"] if r["seed"] == config.SEED]
     write_csv(results_dir, "e4_scaling", scaling)
+
+    logger.info("E4T (M15): تنظیم وزن BM25 با الگوریتم ژنتیک و تپه‌نوردی")
+    all_rows["E4T"] = run_e4_tuning(seeds, collector)
+    write_csv(results_dir, "e4_ga_tuning", all_rows["E4T"])
 
     logger.info("E5: سرتاسری (پایه‌ها در برابر سامانه کامل)")
     all_rows["E5"] = run_e5(seeds, collector)

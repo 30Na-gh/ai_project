@@ -140,6 +140,19 @@ LLM_TEMPERATURE = 0.0
 OLLAMA_HEALTH_TIMEOUT = 2.0  # seconds; short probe so offline fallback is fast
 OLLAMA_REQUEST_TIMEOUT = 120.0
 
+# M15 optional extensions (inference/optional/)
+GA_POPULATION_SIZE = 12
+GA_GENERATIONS = 15
+GA_TOURNAMENT_K = 3
+GA_ELITISM = 2
+GA_CROSSOVER_RATE = 0.9
+GA_MUTATION_RATE = 0.25
+GA_MUTATION_SIGMA = 0.15  # Gaussian sigma as a fraction of the gene range
+BM25_TUNE_BOUNDS = {"k1": (0.2, 3.0), "b": (0.0, 1.0)}
+HC_STEP = 0.1  # neighbor step as a fraction of the gene range
+HC_MAX_STEPS = 60
+ASTAR_CONFIDENCE_PENALTY = 1.0  # edge cost = 1 + penalty * (1 - confidence)
+
 # M4 extraction
 EXTRACTION_MODES = ("regex", "nb", "regex_nb", "llm", "hybrid")
 NB_LAPLACE_ALPHA = 1.0

@@ -368,5 +368,11 @@ def infer(subgraph: Graph, method: str = "forward", as_of: str | None = None,
         return statuses
     if method == "greedy":
         return greedy(subgraph, as_of=as_of, allow_revival=allow_revival)
+    if method == "csp":
+        from inference.optional.csp import csp_infer
+        return csp_infer(subgraph, as_of=as_of, allow_revival=allow_revival)
+    if method == "astar":
+        from inference.optional.astar import astar_infer
+        return astar_infer(subgraph, as_of=as_of, allow_revival=allow_revival)
     raise ValueError(f"روش استنتاج نامعتبر است: «{method}» "
-                     f"(مجاز: forward، backward، greedy)")
+                     f"(مجاز: forward، backward، greedy، csp، astar)")

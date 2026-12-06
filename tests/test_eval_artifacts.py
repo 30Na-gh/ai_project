@@ -22,12 +22,13 @@ RESULTS = config.EVAL_RESULTS_DIR
 
 EXPECTED_CSVS = [
     "e1_extraction", "e2_retrieval", "e2_threshold_calibration",
-    "e3_expansion", "e4_inference", "e4_scaling",
+    "e3_expansion", "e4_inference", "e4_scaling", "e4_ga_tuning",
     "e5_end_to_end", "e6_ablation", "summary",
 ]
 EXPECTED_PNGS = [
     "e1_extraction_f1", "e2_retrieval", "e3_expansion", "e4_scaling",
-    "e4_status_f1", "e5_end_to_end", "e6_ablation", "e6_runtime_memory",
+    "e4_status_f1", "e4_ga_tuning", "e5_end_to_end", "e6_ablation",
+    "e6_runtime_memory",
 ]
 
 
@@ -55,7 +56,7 @@ class TestArtifacts:
         assert len(report["categories"]) >= 5
         for case in report["cases"]:
             assert case["root_cause_en"] and has_persian(case["root_cause_fa"])
-            assert case["experiment"] in ("E1", "E2", "E3", "E4", "E5", "E6")
+            assert case["experiment"] in ("E1", "E2", "E3", "E4", "E4T", "E5", "E6")
 
     def test_error_analysis_markdown_summary(self):
         text = (RESULTS / "error_analysis.md").read_text(encoding="utf-8")
@@ -63,18 +64,39 @@ class TestArtifacts:
 
     def test_e4_optimality_recorded(self):
         rows = read_csv("e4_inference")
-        optimal = [r for r in rows if r["method"] in ("forward", "backward")]
+        optimal = [r for r in rows
+                   if r["method"] in ("forward", "backward", "csp")]
         assert optimal
         for row in optimal:
             assert float(row["macro_f1"]) == 1.0
             assert float(row["accuracy"]) == 1.0
             assert float(row["repealed_as_valid_rate"]) == 0.0
 
+    def test_e4_includes_optional_competitors(self):
+        rows = read_csv("e4_inference")
+        methods = {r["method"] for r in rows}
+        assert {"forward", "backward", "greedy", "csp", "astar"} <= methods
+        astar = [r for r in rows if r["method"] == "astar"]
+        assert astar and all(0.0 < float(r["macro_f1"]) < 1.0 for r in astar)
+
     def test_e4_scaling_covers_three_sizes(self):
         rows = read_csv("e4_scaling")
         sizes = {int(r["n_clauses"]) for r in rows}
         assert sizes == {100, 1000, 10000}
-        assert {r["method"] for r in rows} == {"forward", "backward", "greedy"}
+        assert {r["method"] for r in rows} == {
+            "forward", "backward", "greedy", "csp", "astar"}
+
+    def test_e4t_tuning_artifact(self):
+        rows = read_csv("e4_ga_tuning")
+        assert {r["method"] for r in rows} == {"default", "ga", "hill_climb"}
+        by_seed = {}
+        for row in rows:
+            by_seed.setdefault(row["seed"], {})[row["method"]] = row
+        for seed, group in by_seed.items():
+            baseline = float(group["default"]["mrr"])
+            for method in ("ga", "hill_climb"):
+                assert float(group[method]["mrr"]) >= baseline
+                assert float(group[method]["evaluations"]) > 0
 
     def test_summary_mean_std_multi_seed(self):
         rows = read_csv("summary")
@@ -106,9 +128,9 @@ class TestRunnerSmoke:
     def test_e4_small_optimality_and_csv(self, tmp_path):
         collector = ErrorCollector()
         rows = run_e4((config.SEED,), collector, entries=[("small", config.SEED)])
-        assert len(rows) == 3
+        assert len(rows) == 5
         for row in rows:
-            if row["method"] in ("forward", "backward"):
+            if row["method"] in ("forward", "backward", "csp"):
                 assert row["macro_f1"] == 1.0
         path = write_csv(tmp_path, "smoke", rows)
         assert path.is_file()
